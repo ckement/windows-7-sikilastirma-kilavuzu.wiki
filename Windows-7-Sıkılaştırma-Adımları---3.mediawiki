@@ -1,0 +1,54 @@
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''İlke Dizini'''
+| align="center" style="background:#f0f0f0;"|'''İlke Adı'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 USGCB'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 DOD'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 SSLF'''
+| 
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Adsız SID/Name çevirisine izin ver||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: SAM hesaplarının anonim numaralandırmasına izin verme||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: SAM hesaplarının ve paylaşımlarının anonim numaralandırmasına izin verme||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Anonim kullanıcılara Everyone izinleri uygulansın||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Anonim olarak erişilebilecek Adlandırılmış Kanallar||(Yok)||(Yok)||
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Uzaktan erişilebilir kayıt defteri yolları||System\CurrentControlSet\Control\ProductOptions, System\CurrentControlSet\Control\Server Applications, Software\Microsoft\Windows NT\CurrentVersion||System\CurrentControlSet\Control\ProductOptions, System\CurrentControlSet\Control\Server Applications, Software\Microsoft\Windows NT\CurrentVersion||System\CurrentControlSet\Control\ProductOptions, System\CurrentControlSet\Control\Server Applications, Software\Microsoft\Windows NT\CurrentVersion
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Uzaktan erişilebilir kayıt defteri yolları ve alt yolları||System\CurrentControlSet\Control\Print\Printers, System\CurrentControlSet\Services\Eventlog, Software\Microsoft\OLAP Server, Software\Microsoft\Windows NT\CurrentVersion\Print, Software\Microsoft\Windows NT\CurrentVersion\Windows, System\CurrentControlSet\Control\ContentIndex, System\CurrentControlSet\Control\Terminal Server, System\CurrentControlSet\Control\Terminal Server\UserConfig, System\CurrentControlSet\Control\Terminal Server\DefaultUserConfiguration, Software\Microsoft\Windows NT\CurrentVersion\Perflib, System\CurrentControlSet\Services\SysmonLog||System\CurrentControlSet\Control\Print\Printers, System\CurrentControlSet\Services\Eventlog, Software\Microsoft\OLAP Server, Software\Microsoft\Windows NT\CurrentVersion\Print, Software\Microsoft\Windows NT\CurrentVersion\Windows, System\CurrentControlSet\Control\ContentIndex, System\CurrentControlSet\Control\Terminal Server, System\CurrentControlSet\Control\Terminal Server\UserConfig, System\CurrentControlSet\Control\Terminal Server\DefaultUserConfiguration, Software\Microsoft\Windows NT\CurrentVersion\Perflib, System\CurrentControlSet\Services\SysmonLog||System\CurrentControlSet\Control\Print\Printers, System\CurrentControlSet\Services\Eventlog, Software\Microsoft\OLAP Server, Software\Microsoft\Windows NT\CurrentVersion\Print, Software\Microsoft\Windows NT\CurrentVersion\Windows, System\CurrentControlSet\Control\ContentIndex, System\CurrentControlSet\Control\Terminal Server, System\CurrentControlSet\Control\Terminal Server\UserConfig, System\CurrentControlSet\Control\Terminal Server\DefaultUserConfiguration, Software\Microsoft\Windows NT\CurrentVersion\Perflib, System\CurrentControlSet\Services\SysmonLog
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Adlandırılmış Kanallar ve Paylaşım'lara anonim erişimi kısıtla||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Anonim olarak erişilebilecek paylaşımlar||(Yok)||(Yok)||(Yok)
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ erişimi: Yerel hesaplar için paylaşım ve güvenlik modeli||Klasik – yerel kullanıcıların kimliği kendileri olarak doğrulanır||Klasik – yerel kullanıcıların kimliği kendileri olarak doğrulanır||Klasik – yerel kullanıcıların kimliği kendileri olarak doğrulanır
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: Sonraki parola değişiminde LAN Manager karma değerini depolama||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: Oturum açma saatleri bitiminde oturumdan çıkmaya zorla||Etkin||Etkin||
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: LAN Manager kimlik doğrulama düzeyi||Yalnızca NTLMv2 yanıtı gönder. LM ve NTLM'yi reddet||Yalnızca NTLMv2 yanıtı gönder. LM ve NTLM'yi reddet||Yalnızca NTLMv2 yanıtı gönder. LM ve NTLM'yi reddet
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: LDAP istemcisi imza gereksinimleri||İmzalama için anlaş||İmzalama için anlaş||İmzalama için anlaş
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: NTLM SSP tabanlı (güvenli RPC dahil) istemciler için en düşük oturum güvenliği||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Ağ güvenliği: NTLM SSP tabanlı (güvenli RPC dahil) sunucular için en düşük oturum güvenliği||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir||NTLMv2 oturum güvenliği gerektir, 128 bit şifreleme gerektir
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kurtarma konsolu: Otomatik yönetim oturumu açmaya izin ver ||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kurtarma konsolu: Diskete kopyalamaya ve tüm sürücü ve klasörlere erişime izin ver||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kapatma: Sistemin oturum açmayı gerektirmeden kapatılmasına izin ver||Etkin||Etkin||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kapatma: Sanal bellek disk belleği dosyasını temizle||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem şifrelemesi: Bilgisayarda saklanan kullanıcı anahtarları için sağlam anahtar korumasına zorla||Tanımlı Değil||||Yeni anahtar depolanırken ve kullanılırken kullanıcı girdisi gerekli değil
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem şifrelemesi: Şifreleme, karma ve imza için FIPS uyumlu algoritmaları kullan||Etkin||Etkin||Etkin
+|-
+| 
+|}
