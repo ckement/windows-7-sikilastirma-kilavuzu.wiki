@@ -1,0 +1,35 @@
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''İlke Dizini'''
+| align="center" style="background:#f0f0f0;"|'''İlke Adı'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 USGCB'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 DOD'''
+| align="center" style="background:#f0f0f0;"|'''Windows 7 SSLF'''
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem nesneleri: Windows olmayan alt sistemler için büyük küçük harf duyarlılığının olmamasını gerektir||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem nesneleri: İç sistem nesnelerinin (Simgesel bağlantılar gibi) varsayılan izinlerini güçlendir ||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem ayarları: İsteğe bağlı alt sistemler||Tanımlı Değil||||Tanımlı Değil
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem ayarları: Yazılım kısıtlama İlkeleri için Windows Çalıştırılabilirlerinde Sertifika Kurallarını Kullan||Tanımlı Değil||||Tanımlı Değil
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yerleşik Yönetici hesabı için Yönetici Onay Modu||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yönetici Onay Modu'ndaki yöneticiler için yükseltme isteminin davranışı||İzin iste||İzin iste||Kimlik bilgilerini iste
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Standart kullanıcılar için yükseltme isteminin davranışı||Güvenli masaüstünde kimlik bilgilerini iste||Kimlik bilgilerini iste||Yükseltme isteklerini otomatik olarak reddet
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Uygulama yüklemelerini algıla ve yükseltme isteminde bulun||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yalnızca imzalı ve doğrulanmış olan çalıştırılabilir dosyaları yükselt||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yalnızca güvenilir konumlara yüklenmiş UIAccess uygulamalarını yükseltin||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Tüm yöneticileri Yönetici Onay Modu'nda çalıştır||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yükseltme isterken güvenli masaüstüne geç||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Dosya ve kayıt defteri yazma hatalarını kullanıcı konumlarında sanal olarak oluştur||Etkin||Etkin||Etkin
+|-
+| 
+|}
