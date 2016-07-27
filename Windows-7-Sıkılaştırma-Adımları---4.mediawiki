@@ -30,6 +30,5 @@
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Yükseltme isterken güvenli masaüstüne geç||Etkin||Etkin||Etkin
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Kullanıcı Hesabı Denetimi: Dosya ve kayıt defteri yazma hatalarını kullanıcı konumlarında sanal olarak oluştur||Etkin||Etkin||Etkin
-|-
 | 
 |}
