@@ -9,7 +9,7 @@
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem nesneleri: İç sistem nesnelerinin (Simgesel bağlantılar gibi) varsayılan izinlerini güçlendir ||Etkin||Etkin||Etkin
 |-
-| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem ayarları: İsteğe bağlı alt sistemler||Tanımlı Değil||||Tanımlı Değil
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem ayarları: İsteğe bağlı alt sistemler||Tanımlı Değil|| ||Tanımlı Değil
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Sistem ayarları: Yazılım kısıtlama İlkeleri için Windows Çalıştırılabilirlerinde Sertifika Kurallarını Kullan||Tanımlı Değil||||Tanımlı Değil
 |-
