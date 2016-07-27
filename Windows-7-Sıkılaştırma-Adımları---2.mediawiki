@@ -25,7 +25,7 @@
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Oturum açmaya çalışan kullanıcılar için ileti metni||(Bir uyarı yazısı)||DoD Amblemi||Tanımlı Değil
 |-
-| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Oturum açmaya çalışan kullanıcılar için ileti başlığı||-- UYARI --||DoD Amblemi||Tanımlı Değil
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Oturum açmaya çalışan kullanıcılar için ileti başlığı||UYARI||DoD Amblemi||Tanımlı Değil
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Önbelleğe alınacak önceki oturum sayısı (etki alanı denetleyicisinin olmadığı durumlarda)||2||2 ya da daha az||0 oturum
 |-
