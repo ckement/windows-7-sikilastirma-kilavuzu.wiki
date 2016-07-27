@@ -7,5 +7,47 @@
 |-
 | Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Aygıtlar: Disket erişimini yalnızca yerel olarak oturum açan kullanıcılarla sınırla||Devre dışı||Devre dışı||Devre dışı
 |-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: Güvenli kanal verisini dijital olarak şifrele (her zaman)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: Güvenli kanal verisini dijital olarak şifrele (uygun olduğunda)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: Güvenli kanal verisini dijital olarak imzala (uygun olduğunda)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: Makine hesabı parola değişikliklerini devreden çıkar||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: En uzun hesap parola yaşı||30 gün||30 gün||30 gün
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etki alanı üyesi: Güçlü (Windows 2000 veya daha sonraki) oturum anahtarı gerektir||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Son kullanıcı adını görüntüleme||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: CTRL+ALT+DEL gerektirme||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Oturum açmaya çalışan kullanıcılar için ileti metni||(Bir uyarı yazısı)||DoD Amblemi||Tanımlı Değil
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Oturum açmaya çalışan kullanıcılar için ileti başlığı||-- UYARI --||DoD Amblemi||Tanımlı Değil
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Önbelleğe alınacak önceki oturum sayısı (etki alanı denetleyicisinin olmadığı durumlarda)||2||2 ya da daha az||0 oturum
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Süre sonuna gelmeden önce kullanıcının parolasını değiştirmesini iste||14 gün||14 gün veya daha fazlası||14 gün
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: İş istasyonunu kilitlemek için Etki Alanı Denetleyicisi kimlik doğrulaması gerektir||Devre dışı||Devre dışı||Etkin/Devre dışı (desktop/laptop)
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Etkileşimli oturum açma: Akıllı kart çıkarma davranışı||İş istasyonunu kilitle||İş istasyonunu kilitle||İş istasyonunu kilitle
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ istemcisi: İletişimleri dijital olarak imzala (her zaman)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ istemcisi: İletişimleri dijital olarak imzala (sunucu kabul ederse)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ istemcisi: Üçüncü taraf SMB sunucularına şifrelenmemiş parola gönder||Devre dışı||Devre dışı||Devre dışı
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ sunucusu: Oturumu askıya almadan önce gerekli olan boşta kalma süresi||15 dakika||15 dakika||15 dakika
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ sunucusu: İletişimleri dijital olarak imzala (her zaman)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ sunucusu: İletişimleri dijital olarak imzala (istemci kabul ederse)||Etkin||Etkin||Etkin
+|-
+| Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik seçenekleri||Microsoft ağ sunucusu: Oturum açma saati sona erdiğinde istemcilerin bağlantısını kes||Etkin||Etkin||Etkin
+|-
 | 
 |}
