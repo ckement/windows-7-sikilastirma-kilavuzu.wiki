@@ -1,7 +1,7 @@
 #Genel Bakış
 Bu sayfa, CIS Microsoft Windows 7 Benchmark v2.1.0 dokümanındaki konfigürasyon tavsiyelerinden bir bölümünü içermektedir.
 #Tavsiyeler
-##1 Bilgisayar Yapılandırması
+##1. Bilgisayar Yapılandırması
 ###1.1 Yönetim Şablonları
 ####1.1.1 Windows Bileşenleri
 #####1.1.1.1 BitLocker Drive Encryption
@@ -94,7 +94,7 @@ _adımlar buraya gelecek_
 _adımlar buraya gelecek_
 ######1.2.1.4.2 Password Policy
 _adımlar buraya gelecek_
-##2 User Configuration
+##2. User Configuration
 ###2.1 Administrative Templates
 ####2.1.1 Windows Components
 #####2.1.1.1 Attachment Manager
