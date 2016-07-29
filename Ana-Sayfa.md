@@ -98,7 +98,20 @@ _adımlar buraya gelecek_
 ###2.1 Yönetim Şablonları
 ####2.1.1 Windows Bileşenleri
 #####2.1.1.1 Ek Yöneticisi
-_adımlar buraya gelecek_
+**''i '' yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
+
 ####2.1.2 Denetim Masası
 #####2.1.2.1 Kişiselleştirme
 **'Ekran koruyucuyu etkinleştir'i 'Etkin' yap**
@@ -116,6 +129,18 @@ _*İyileştirme:*_
 asd
 
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
 
 
 
