@@ -102,10 +102,13 @@ _adımlar buraya gelecek_
 ####2.1.2 Denetim Masası
 #####2.1.2.1 Kişiselleştirme
 **'Ekran koruyucuyu etkinleştir'i 'Etkin' yap**
-_*Tanım:*_
-_*Gerekçe:*_
-_*İyileştirme:*_
 
+_*Tanım:*_
+sdf
+_*Gerekçe:*_
+asd
+_*İyileştirme:*_
+asd
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
 
 
