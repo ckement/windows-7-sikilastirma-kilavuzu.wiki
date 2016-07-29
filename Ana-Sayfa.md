@@ -60,47 +60,47 @@ _adımlar buraya gelecek_
 _adımlar buraya gelecek_
 ######1.2.1.1.2 Kullanıcı Hakları Ataması
 _adımlar buraya gelecek_
-#####1.2.1.2 Advanced Audit Policy Configuration
-######1.2.1.2.1 Audit 
-#######1.2.1.2.1.1 System
+#####1.2.1.2 Gelişmiş Denetim İlkesi Yapılandırması
+######1.2.1.2.1 Denetim İlkeleri
+#######1.2.1.2.1.1 Sistem
 _adımlar buraya gelecek_
-#######1.2.1.2.1.2 Object Access
+#######1.2.1.2.1.2 Nesne Erişimi
 _adımlar buraya gelecek_
-#######1.2.1.2.1.3 Logon/Logoff
+#######1.2.1.2.1.3 Oturum Açma/Kapatma
 _adımlar buraya gelecek_
-#######1.2.1.2.1.4 DS Access
+#######1.2.1.2.1.4 DS Erişimi
 _adımlar buraya gelecek_
-#######1.2.1.2.1.5 Detailed Tracking
+#######1.2.1.2.1.5 Ayrıntılı İzleme
 _adımlar buraya gelecek_
-#######1.2.1.2.1.6 Policy Change
+#######1.2.1.2.1.6 İlke Değişimi
 _adımlar buraya gelecek_
-#######1.2.1.2.1.7 Account Management
+#######1.2.1.2.1.7 Hesap Yönetimi
 _adımlar buraya gelecek_
-#######1.2.1.2.1.8 Account Logon
+#######1.2.1.2.1.8 Hesap Oturum Açma
 _adımlar buraya gelecek_
-#######1.2.1.2.1.9 Privilege Use
+#######1.2.1.2.1.9 Ayrıcalık Kullanımı
 _adımlar buraya gelecek_
-#####1.2.1.3 Windows Firewall with Advanced Security
-######1.2.1.3.1 Windows Firewall with Advanced Security
-#######1.2.1.3.1.1 Windows Firewall Properties
-########1.2.1.3.1.1.1 Private Profile
+#####1.2.1.3 Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı
+######1.2.1.3.1 Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı
+#######1.2.1.3.1.1 Windows Güvenlik Duvarı Özellikleri
+########1.2.1.3.1.1.1 Özel Profil
 _adımlar buraya gelecek_
-########1.2.1.3.1.1.2 Public Profile
+########1.2.1.3.1.1.2 Ortak Profil
 _adımlar buraya gelecek_
-########1.2.1.3.1.1.3 Domain Profile
+########1.2.1.3.1.1.3 Etki Alanı Profili
 _adımlar buraya gelecek_
-#####1.2.1.4 Account Policies
-######1.2.1.4.1 Account Lockout Policy
+#####1.2.1.4 Hesap İlkeleri
+######1.2.1.4.1 Hesap Kilitleme İlkesi
 _adımlar buraya gelecek_
-######1.2.1.4.2 Password Policy
+######1.2.1.4.2 Parola İlkesi
 _adımlar buraya gelecek_
-##2. User Configuration
-###2.1 Administrative Templates
-####2.1.1 Windows Components
-#####2.1.1.1 Attachment Manager
+##2. Kullanıcı Yapılandırması
+###2.1 Yönetim Şablonları
+####2.1.1 Windows Bileşenleri
+#####2.1.1.1 Ek Yöneticisi
 _adımlar buraya gelecek_
-####2.1.2 Control Panel
-#####2.1.2.1 Personalization
+####2.1.2 Denetim Masası
+#####2.1.2.1 Kişiselleştirme
 _adımlar buraya gelecek_
 
 
