@@ -104,11 +104,17 @@ _adımlar buraya gelecek_
 **'Ekran koruyucuyu etkinleştir'i 'Etkin' yap**
 
 _*Tanım:*_
+
 sdf
+
 _*Gerekçe:*_
+
 asd
+
 _*İyileştirme:*_
+
 asd
+
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
 
 
