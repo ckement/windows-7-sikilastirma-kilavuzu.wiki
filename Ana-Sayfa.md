@@ -86,14 +86,66 @@ _adımlar buraya gelecek_
 ########1.2.1.3.1.1.1 Özel Profil
 _adımlar buraya gelecek_
 ########1.2.1.3.1.1.2 Ortak Profil
-_adımlar buraya gelecek_
+**''i '' yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
+
 ########1.2.1.3.1.1.3 Etki Alanı Profili
-_adımlar buraya gelecek_
+**''i '' yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
+
 #####1.2.1.4 Hesap İlkeleri
 ######1.2.1.4.1 Hesap Kilitleme İlkesi
-_adımlar buraya gelecek_
+**''i '' yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
+
 ######1.2.1.4.2 Parola İlkesi
-_adımlar buraya gelecek_
+**''i '' yap**
+
+_*Tanım:*_
+
+sdf
+
+_*Gerekçe:*_
+
+asd
+
+_*İyileştirme:*_
+
+asd
+
 ##2. Kullanıcı Yapılandırması
 ###2.1 Yönetim Şablonları
 ####2.1.1 Windows Bileşenleri
