@@ -101,7 +101,10 @@ _adımlar buraya gelecek_
 _adımlar buraya gelecek_
 ####2.1.2 Denetim Masası
 #####2.1.2.1 Kişiselleştirme
-__'Ekran koruyucuyu etkinleştir'i 'Etkin' yap__
+**'Ekran koruyucuyu etkinleştir'i 'Etkin' yap**
+_*Tanım:*_
+_*Gerekçe:*_
+_*İyileştirme:*_
 
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
 
