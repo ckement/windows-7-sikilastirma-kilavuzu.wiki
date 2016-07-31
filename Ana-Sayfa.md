@@ -20,10 +20,27 @@ Bitlocker PIN için F1-F10 tuşlarının kullanılmasını gerektirir. Bu da PIN
 
 _*İyileştirme:*_
 
-Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *7*yi seçiniz.
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *7*'yi seçiniz.
 
 ######1.1.1.1.2 Sabit Veri Sürücüleri
-_adımlar buraya gelecek_
+**'En kısa PIN uzunluğunu başlangıç için yapılandır'ı 'Etkin:7'yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı bir Güvenilir Platform Modülü (TPM) başlatma PIN'i için en kısa uzunluk yapılandırmanıza izin verir. Bu ilke ayarı BitLocker'ı açtığınızda uygulanır. Başlatma PIN'inin en az 4, en çok 20 rakamlık bir uzunluğu olmalıdır.
+Bu ilke ayarını etkinleştirirseniz, başlatma PIN'i ayarlanırken en az belirli bir sayıda rakam kullanılmasını isteyebilirsiniz.
+Bu ilke ayarını devre dışı bırakır veya yapılandırmazsanız, kullanıcılar uzunluğu 4 ile 20 rakam arasında olan bir başlatma PIN'i yapılandırabilir.
+
+_*Gerekçe:*_
+
+Bitlocker PIN için F1-F10 tuşlarının kullanılmasını gerektirir. Bu da PIN'in her hanesi için 10 olasılık demektir. Uzun olmayan bir PIN kullanımı, saldırganın doğru PIN'i tahmin etme ihtimalini artırır.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *7*'yi seçiniz.
+
+Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\BitLocker Drive Encryption\İşletim Sistemi Sürücüleri
+
 ######1.1.1.1.3 Çıkarılabilir Veri Sürücüleri
 _adımlar buraya gelecek_
 #####1.1.1.2 Otomatik Kullan İlkeleri
