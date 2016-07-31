@@ -22,6 +22,8 @@ _*İyileştirme:*_
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *7*'yi seçiniz.
 
+Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\BitLocker Drive Encryption\İşletim Sistemi Sürücüleri
+
 ######1.1.1.1.2 Sabit Veri Sürücüleri
 **'En kısa PIN uzunluğunu başlangıç için yapılandır'ı 'Etkin:7'yap**
 
