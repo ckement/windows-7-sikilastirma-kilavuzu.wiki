@@ -1253,8 +1253,8 @@ Bu güvenlik ayarı, bir kullanıcı hesabı parolasının içerebileceği en az
 
 Varsayılan:
 
-**Etki alanı denetleyicilerinde 7.
-**Tek başına sunucularda 0.
+* Etki alanı denetleyicilerinde 7.
+* Tek başına sunucularda 0.
 
 Not: Varsayılan olarak, üye bilgisayarlar kendi etki alanı denetleyicilerinin yapılandırmasına uyar.
 
