@@ -418,7 +418,7 @@ Bu ayarın etkinleştirilmesi durumunda yönetici kullanıcılar kullanıcı adl
 
 Uzak Masaüstü Hizmetleri oturumunda (sürücü yeniden yönlendirme) istemci sürücülerinin eşlenmesinin engellenip engellenmeyeceğini belirtir. 
 
-Varsayılan olarak, bir RD Oturumu Ana Bilgisayarı sunucusu bağlantı sırasında istemci sürücülerini otomatik olarak eşler. Eşlenen sürücüler Windows Gezgini veya Bilgisayar'daki oturum klasörü ağacında <bilgisayaradı> üzerindeki <sürücüharfi> biçiminde görünür. Bu ayarı, bu davranışı geçersiz kılmak için kullanabilirsiniz. 
+Varsayılan olarak, bir RD Oturumu Ana Bilgisayarı sunucusu bağlantı sırasında istemci sürücülerini otomatik olarak eşler. Eşlenen sürücüler Windows Gezgini veya Bilgisayar'daki oturum klasörü ağacında <bilgisayaradı> üzerindeki <sürücüharfi>  biçiminde görünür. Bu ayarı, bu davranışı geçersiz kılmak için kullanabilirsiniz. 
 
 Durum Etkin olarak ayarlanırsa, Uzam Masaüstü Hizmetleri oturumunda istemci sürücüsü yeniden yönlendirmesine izin verilmez. 
 
