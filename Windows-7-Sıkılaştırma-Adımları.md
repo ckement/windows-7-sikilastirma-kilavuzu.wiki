@@ -14,7 +14,10 @@ Bu sütunda 3 farklı referansın önerdikleri ayar belirtilmiştir. Burada beli
 ## Yerel Grup İlkesi Düzenleyicisi'ne erişim
 Yerel Grup İlkesi Düzenleyicisi'ne Windows+R tuşlarına basarak çıkan ekranda "gpedit.msc" yazarak, ya da direkt Windows dizininden (Örn: "C:\Windows\System32\gpedit.msc") erişebilirsiniz.
 
-[1]: www.abc.com
-[2]:
-[3]:
-[4]:
+[1]: https://github.com/ckement/windows-7-sikilastirma-kilavuzu/wiki/Windows-7-S%C4%B1k%C4%B1la%C5%9Ft%C4%B1rma-Ad%C4%B1mlar%C4%B1---1
+
+[2]: https://github.com/ckement/windows-7-sikilastirma-kilavuzu/wiki/Windows-7-S%C4%B1k%C4%B1la%C5%9Ft%C4%B1rma-Ad%C4%B1mlar%C4%B1---2
+
+[3]: https://github.com/ckement/windows-7-sikilastirma-kilavuzu/wiki/Windows-7-S%C4%B1k%C4%B1la%C5%9Ft%C4%B1rma-Ad%C4%B1mlar%C4%B1---3
+
+[4]: https://github.com/ckement/windows-7-sikilastirma-kilavuzu/wiki/Windows-7-S%C4%B1k%C4%B1la%C5%9Ft%C4%B1rma-Ad%C4%B1mlar%C4%B1---4
