@@ -638,7 +638,7 @@ Yardım masası, destek personeli vs. proaktif bir şekilde Uzaktan Yardım öne
 #####1.1.2.5 Grup İlkesi
 
 
-**'Uzaktan Yardım Sunma'yı 'Devre dışı' yap**
+**'Kayıt defteri ilkesini işleme'yi 'Etkin' yap**
 
 **Tanım:**
 
