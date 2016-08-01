@@ -1348,13 +1348,13 @@ Yapılandırıldığında, bu boşta kalma süresi en az 1 saniye ve en çok 86.
 
 Aşağıdaki durumlarda bu ayarın etkisi yoktur:
 
-    - Ayar devre dışı veya yapılandırılmamış.
+  - Ayar devre dışı veya yapılandırılmamış.
 
-    - Bekleme süresi sıfır olarak ayarlanmış.
+  - Bekleme süresi sıfır olarak ayarlanmış.
 
-    - "Ekran koruyucuyu etkinleştir" ayarı devre dışı bırakılmış.
+  - "Ekran koruyucuyu etkinleştir" ayarı devre dışı bırakılmış.
 
-    - Ne "Ekran koruyucu çalıştırılabilir adı" ayarı, ne de istemci bilgisayarın Kişiselleştirme ve Görüntü Denetim Masası istemcide geçerli, var olan bir ekran koruyucu programı belirtmiyor.
+  - Ne "Ekran koruyucu çalıştırılabilir adı" ayarı, ne de istemci bilgisayarın Kişiselleştirme ve Görüntü Denetim Masası istemcide geçerli, var olan bir ekran koruyucu programı belirtmiyor.
 
 Yapılandırılmadığında, istemcideki Kişiselleştirme veya Görüntü Denetim Masası'nda bulunan Ekran Koruyucu iletişim kutusunda ayarlanan süre kullanılır. Varsayılan değer 15 dakikadır.
 
