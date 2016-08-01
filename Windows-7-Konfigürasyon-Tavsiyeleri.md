@@ -334,7 +334,7 @@ Veri Yürütme Engellemesi sistem sadece dosya saklamayı beklerken bir kodun ç
 
 **İyileştirme:**
 
-Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Windows Gezgini\Internet Explorer için Veri Yürütme Engellemesini kapat
 
