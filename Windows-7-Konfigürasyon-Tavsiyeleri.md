@@ -960,21 +960,21 @@ _*Tanım:*_
 
 Bu ilke ayarı, güvenlik denetim ilkesi ayarlarında yapılan aşağıdaki gibi değişiklikleri denetlemenize olanak tanır:
 
-	***Denetim İlkesi nesnesindeki ayarlara ilişkin izinler ve denetim ayarları
+	* Denetim İlkesi nesnesindeki ayarlara ilişkin izinler ve denetim ayarları
 
-	***Sistem denetim ilkesinde yapılan değişiklikler.
+	* Sistem denetim ilkesinde yapılan değişiklikler.
 
-	***Güvenlik olayı kaynaklarının kaydı.
+	* Güvenlik olayı kaynaklarının kaydı.
 
-	***Güvenlik olayı kaynaklarının kaydının silinmesi.
+	* Güvenlik olayı kaynaklarının kaydının silinmesi.
 
-	***Kullanıcı başına denetim ayarlarında yapılan değişiklikler.
+	* Kullanıcı başına denetim ayarlarında yapılan değişiklikler.
 
-	***CrashOnAuditFail değerinde yapılan değişiklikler.
+	* CrashOnAuditFail değerinde yapılan değişiklikler.
 
-	***Dosya sistemi veya kayıt defteri nesnesinde yapılan sistem erişim denetim listesi değişiklikleri.
+	* Dosya sistemi veya kayıt defteri nesnesinde yapılan sistem erişim denetim listesi değişiklikleri.
 
-	***Özel Gruplar listesinde yapılan değişiklikler.
+	* Özel Gruplar listesinde yapılan değişiklikler.
 
 Not: Sistem erişim denetim listesi (SACL) değişiklik denetimi, bir nesnenin SACL'si değiştiğinde ve ilke değişikliği kategorisi etkinleştirildiğinde gerçekleştirilir. Kısıtlı erişim denetim listesi (DACL) ve sahip değişiklikleri, nesne erişim denetimi etkinleştirildiğinde ve nesnenin SACL'si DACL/Sahip değişikliğini denetlemek üzere yapılandırıldığında denetlenir.
 
