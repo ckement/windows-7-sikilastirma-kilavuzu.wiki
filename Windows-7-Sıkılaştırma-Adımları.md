@@ -1,13 +1,7 @@
 # Windows 7 Türkçe Sıkılaştırma Kılavuzu
 Bu wiki'deki sıkılaştırma adımları ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından yayınlanan dokümanlar baz alınarak hazırlanmıştır (kaynak: https://usgcb.nist.gov/usgcb/microsoft/download_win7.html). İlgili kaynakta 3 farklı referansa (USGCB, US DOD, SSLF) göre yapılması gereken ayarlar belirtilmiş, bu wiki'de de bu 3 referansa sadık kalınmıştır. Çok sayıda ayar olduğu için adımlar tablo halinde verilmiştir. Adımlara aşağıdaki linklerden erişilebilir.
 
-[Sayfa-1](www.abc.com)
-
-[Sayfa-2](www.abc.com)
-
-[Sayfa-3][3]
-
-[Sayfa-4][4]
+[Sayfa-1][1], [Sayfa-2][2], [Sayfa-3][3], [Sayfa-4][4]
 
 
 ## Tablo Sütunlarının Açıklamaları
@@ -20,3 +14,7 @@ Bu sütunda 3 farklı referansın önerdikleri ayar belirtilmiştir. Burada beli
 ## Yerel Grup İlkesi Düzenleyicisi'ne erişim
 Yerel Grup İlkesi Düzenleyicisi'ne Windows+R tuşlarına basarak çıkan ekranda "gpedit.msc" yazarak, ya da direkt Windows dizininden (Örn: "C:\Windows\System32\gpedit.msc") erişebilirsiniz.
 
+[1]: www.abc.com
+[2]:
+[3]:
+[4]:
