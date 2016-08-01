@@ -612,9 +612,9 @@ Bu ilkeyi etkinleştirirseniz, yardım edenlerin Uzaktan Yardım sağlamak kulla
 
 Yardımcılar listesini yapılandırmak için "Göster"i tıklatın. Açılan pencerede, yardımcıların adlarını girebilirsiniz. Her kullanıcıyı veya grubu tek tek ekleyin. Yardımcı kullanıcı veya kullanıcı gruplarının adını girerken aşağıdaki biçimi kullanın:
 
-<Etki Alanı Adı>\<Kullanıcı Adı> veya
+*Etki Alanı Adı* \ *Kullanıcı Adı* veya
 
-<Etki Alanı Adı>\<Grup Adı>
+*Etki Alanı Adı* \ *Grup Adı*
 
 Bu ilkeyi etkinleştirirseniz, Uzaktan Yardım iletişimlerine izin vermek üzere güvenlik duvarı özel durumlarını da etkinleştirmelisiniz. İstenmeyen Uzaktan Yardım (Uzaktan Yardım Öner) için gereken güvenlik duvarı özel durumları çalıştırdığınız Windows sürümüne bağlıdır.
 
