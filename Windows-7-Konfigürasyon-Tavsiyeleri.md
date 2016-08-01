@@ -120,6 +120,7 @@ Saldırgan bu özelliği bilgisayarda bir program çalıştırarak bilgisayara y
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *Tüm sürücüler*i seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Otomatik kullan ilkeleri\Otomatik çalıştır özelliğini kapat
+
 **Etki:**
 
 Kullanıcılar çıkarılabilir sürücüdeki setup ya da kurulum dosyalarını manuel olarak çalıştırmak zorunda kalacaklardır.
