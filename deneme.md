@@ -808,104 +808,486 @@ Eğer bu ayar yapılmazsa, güvenlik ile ilgili olaylar belirlenemeyebilir ya da
 
 
 #######1.2.1.2.1.2 Nesne Erişimi
-_adımlar buraya gelecek_
+
+
+
+**'Diğer Nesne Erişim Olaylarını Denetle'yi 'Denetleme' yap**
+
+_*Tanım:*_
+
+Diğer Nesne Erişim Olayları 
+
+Bu ilke ayarı, görev zamanlayıcı işlerinin veya COM+ nesnelerinin yönetimi tarafından oluşturulan olayları denetlemenize olanak tanır. 
+Zamanlayıcı işleri için denetlenen olaylar:
+	Oluşturulan iş.
+	Silinen iş.
+	Etkinleştirilen iş.
+	Devre dışı bırakılan iş.
+	Güncelleştirilen iş.
+COM+ nesneleri için denetlenen olaylar:
+	Eklenen katalog nesnesi
+	Güncelleştirilen katalog nesnesi
+	Silinen katalog nesnesi
+
+
+_*Gerekçe:*_
+
+Bu ayarın etkin yapılması, bir güvenlik olayı olduğu zaman neler olduğunun incelenebilmesini sağlar. Ancak, tüm olayların kaydının tutulması da büyük boyutlu harddiskler gerektirecek ve sistem performansını etkileyecektir. Ayrıca, kötü niyetli bir kullanıcı milyonlarca hata olayı oluşturup güvenlik kaydını doldurarak bilgisayarın kilitlenmesini sağlayabilir.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Denetim yok* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Nesne Erişimi\Diğer Nesne Erişim Olaylarını Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, güvenlik ile ilgili bazı olaylar belirlenemeyebilir ya da elde yeterince delil olmayabilir. Şirket politikalarına göre bu ayarın yapılıp yapılmayacağı belirlenebilir.
+
+
+
 #######1.2.1.2.1.3 Oturum Açma/Kapatma
-_adımlar buraya gelecek_
+
+
+
+**'Oturum Açı Denetle'yi 'Başarı ve Hata' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı bilgisayarda kullanıcı hesabı oturum açma girişimleri tarafından oluşturulan olayları denetlemenize olanak tanır. 
+Bu alt kategorideki olaylar oturum oluşturmayla ilgilidir ve erişilmiş olan bilgisayarda gerçekleşir. Etkileşimli oturum açma için, güvenlik denetim olayı kullanıcı hesabının oturum açtığı bilgisayarda oluşturulur. Ağdaki paylaşılan klasörlere erişim gibi bir ağ oturumunda güvenlik denetimi olayı, kaynağı barındıran bilgisayarda oluşturulur. Aşağıdaki olaylar oluşturulur:
+	Başarılı oturum açma girişimleri
+	Başarısız oturum açma girişimleri
+	Açık kimlik bilgilerinin kullanıldığı oturum açma girişimleri. Bu olay, işlem hesabı kimlik bilgilerini açık bir şekilde belirterek bu hesapta oturum açma girişiminde bulunduğunda oluşturulur. Bu durum en yaygın olarak, zamanlanan görevler gibi toplu oturum açma yapılandırmalarında veya RUNAS komutu kullanıldığında ortaya çıkar.
+	Güvenlik tanımlayıcılarına (SID) filtre uygulanması ve oturum açma izni verilmemesi 
+
+
+_*Gerekçe:*_
+
+Bu ayarın etkin yapılması, kötü niyetli bir kullanıcının oturum açma girişimlerinin denetlenebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneklerini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Oturum Açma/Kapatma\Oturum Açı Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
+
+
 #######1.2.1.2.1.4 DS Erişimi
-_adımlar buraya gelecek_
+
+
+
+
+**'Dizin Hizmeti Erişimini Denetle'yi 'Denetim yok' yap**
+
+_*Tanım:*_
+
+Dizin Hizmeti Erişimi
+
+Bu ilke ayarı, Active Directory Etki Alanı Hizmetleri (AD DS) nesnesine erişildiğinde oluşturulan olayları denetlemenize olanak tanır. 
+
+Yalnızca eşleşen sistem erişim denetim listesi (SACL) bulunan AD DS nesneleri günlüğe kaydedilir.
+
+Bu alt kategorideki olaylar, Windows'un önceki sürümlerinde kullanılabilen Dizin Hizmeti Erişimi olaylarına benzer.
+
+Hacim: Etki alanı denetleyicilerinde Yüksek. İstemci bilgisayarlarında Yok.
+
+İstemci sürümlerinde varsayılan: Denetim Yok.
+
+Sunucu sürümlerinde varsayılan: Başarılı.
+
+_*Gerekçe:*_
+
+Bu ayarın yapılmaması, daha önceki denetleme adımlarında da olduğu gibi kötü niyetli girişimlerin denetlenebilmesine olanak sağlar. Ancak, diğer denetleme yapılandırmalarında da olduğu gibi, bu kayıtlar şiştiği zaman sistem performansını olumsuz yönde etkileyebilir. Kötü niyetli bir kullanıcı bu kayıtları şişirecek hamlelerde bulunabilir.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Denetim yok* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\DS Erişimi\Dizin Hizmeti Erişimini Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, bazı güvenlik tehditlerinin kaydı oluşturulmayabilir.
+
+
+
 #######1.2.1.2.1.5 Ayrıntılı İzleme
-_adımlar buraya gelecek_
+
+
+
+
+**'İşlem Oluşturmayı Denetle'yi 'Başarı' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı, işlem oluşturulduğunda veya başlatıldığında oluşturulan olayları denetlemenize olanak tanır. İşlemi oluşturan uygulamanın veya kullanıcının adı da denetlenir.
+
+Bu ilke ayarını yapılandırırsanız, işlem oluşturulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı girişimleri, Hata denetimleri de başarısız girişimleri kaydeder.
+Bu ilke ayarını yapılandırmazsanız, işlem oluşturulduğunda hiçbir denetim olayı oluşturulmaz.
+
+Hacim: Bilgisayarın nasıl kullanıldığına bağlıdır. 
+
+
+_*Gerekçe:*_
+
+Bu ayarın yapılması, diğer denetleme yapılandırmalarında olduğu gibi bilgisayarda oluşturulan işlemlerin denetlenebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Ayrıntılı İzleme\İşlem Oluşturmayı Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
+
+
+
 #######1.2.1.2.1.6 İlke Değişimi
-_adımlar buraya gelecek_
+
+
+
+
+**'İlke Değişimini Denetle'yi 'Başarı' ve 'Hata' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı, güvenlik denetim ilkesi ayarlarında yapılan aşağıdaki gibi değişiklikleri denetlemenize olanak tanır:
+
+	***Denetim İlkesi nesnesindeki ayarlara ilişkin izinler ve denetim ayarları
+
+	***Sistem denetim ilkesinde yapılan değişiklikler.
+
+	***Güvenlik olayı kaynaklarının kaydı.
+
+	***Güvenlik olayı kaynaklarının kaydının silinmesi.
+
+	***Kullanıcı başına denetim ayarlarında yapılan değişiklikler.
+
+	***CrashOnAuditFail değerinde yapılan değişiklikler.
+
+	***Dosya sistemi veya kayıt defteri nesnesinde yapılan sistem erişim denetim listesi değişiklikleri.
+
+	***Özel Gruplar listesinde yapılan değişiklikler.
+
+Not: Sistem erişim denetim listesi (SACL) değişiklik denetimi, bir nesnenin SACL'si değiştiğinde ve ilke değişikliği kategorisi etkinleştirildiğinde gerçekleştirilir. Kısıtlı erişim denetim listesi (DACL) ve sahip değişiklikleri, nesne erişim denetimi etkinleştirildiğinde ve nesnenin SACL'si DACL/Sahip değişikliğini denetlemek üzere yapılandırıldığında denetlenir.
+
+Bu ilke ayarını yapılandırırsanız, uzak RPC bağlantısı girişiminde bulunulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı girişimleri, Hata denetimleri de başarısız girişimleri kaydeder.
+Bu ilke ayarını yapılandırmazsanız, uzak RPC bağlantısı girişimlerinde hiçbir denetim olayı oluşturulmaz.
+
+_*Gerekçe:*_
+
+Bu ayarın yapılması, denetleme ilkelerinin değiştirilip değiştirilmediğinin ya da değiştirilmeye çalışıldığının görülebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\İlke Değişimi\İlke Değişimini Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
+
+
+
 #######1.2.1.2.1.7 Hesap Yönetimi
-_adımlar buraya gelecek_
+
+
+
+
+**'Kullanıcı Hesabı Yönetimini Denetle'yi 'Başarı' ve 'Hata' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı kullanıcı hesaplarındaki değişiklikleri denetlemenize olanak tanır. Olaylar şunlardır:
+	Kullanıcı hesabının oluşturulması, değiştirilmesi, silinmesi; yeniden adlandırılması, devre dışı bırakılması, kilitlenmesi veya kilidinin açılması.
+	Kullanıcı hesabı parolasının ayarlanması veya değiştirilmesi.
+	Kullanıcı hesabının SID Geçmişi'ne güvenlik tanımlayıcısı (SID) eklenmesi.
+	Dizin Hizmetleri Geri Yükleme Modu parolasının yapılandırılması.
+	Yönetici yetkilerine sahip kullanıcı hesapları izinlerinin değiştirilmesi.
+	Kimlik Bilgisi Yöneticisi kimlik bilgilerinin yedeklenmesi veya geri 
+yüklenmesi.
+
+Bu ilke ayarını yapılandırırsanız, kullanıcı hesabını değiştirme girişiminde bulunulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı girişimleri, Hata denetimleri de başarısız girişimleri kaydeder. Bu ilke ayarını yapılandırmazsanız, kullanıcı hesabı değişikliklerinde hiçbir denetim olayı oluşturulmaz.
+
+Hacim: Düşük.
+
+Varsayılan: Başarılı.
+
+_*Gerekçe:*_
+
+Bu ayarın yapılması, bir kullanıcı hesabının değiştirilmeye çalışıldığının görülebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Hesap Yönetimi\İlke Değişimini Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, sadece başarılı değil başarısız girişimler de kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
+
+
+
 #######1.2.1.2.1.8 Hesap Oturum Açma
-_adımlar buraya gelecek_
+
+
+**'Kimlik Bilgisi Doğrulamayı Denetle'yi 'Başarı' ve 'Hata' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı, kullanıcı hesabı oturum açma kimlik bilgileri üzerinde yapılan doğrulama sınamalarıyla oluşturulan olayları denetlemenize olanak tanır.
+
+Bu alt kategorideki olaylar yalnızca bilgisayarın bu kimlik bilgileri üzerinde yetkisi olduğunda gerçekleşir. Etki alanı hesaplarında, etki alanı denetleyicisi yetkilidir. Yerel hesaplarda, yerel bilgisayar yetkilidir.
+
+Hacim: Etki alanı denetleyicilerinde Yüksek.
+
+İstemci sürümlerinde varsayılan: Denetim Yok.
+
+Sunucu sürümlerinde varsayılan: Başarılı.
+
+_*Gerekçe:*_
+
+Bu ayarın yapılması, oturum açma kimlik bilgileri üzerinde yapılan doğrulama sınamalarının görülebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Hesap Oturumu Açma\Kimlik Bilgisi Doğrulamayı Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, sadece başarılı değil başarısız sınamalar da kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
+
+
+
 #######1.2.1.2.1.9 Ayrıcalık Kullanımı
-_adımlar buraya gelecek_
+
+
+
+**'Hassas Ayrıcalık Kullanımını Denetle'yi 'Başarı' ve 'Hata' yap**
+
+_*Tanım:*_
+
+Bu ilke ayarı, aşağıdaki gibi hassas ayrıcalıklar (kullanıcı hakları) kullanıldığında oluşturulan olayları denetlemenize olanak tanır:
+	**Ayrıcalıklı bir hizmetin çağrılması.
+	**Aşağıdaki ayrıcalıklardan birinin çağrılması:
+		***İşletim sisteminin parçası gibi davranma.
+		***Dosyaları ve dizinleri yedekleme.
+		***Belirteç nesnesi oluşturma.
+		***Programların hatalarını ayıklama.
+		***Bilgisayar ve kullanıcı hesaplarına temsilci seçilmek üzere güvenilmesini sağlama.
+		***Güvenlik denetimleri oluşturma.
+		***Kimlik doğrulamasından sonra istemcinin özelliklerini alma.
+		***Aygıt sürücülerini yükleme ve kaldırma.
+		***Denetim ve güvenlik günlüğünü yönetme.
+		***Üretici yazılımı ortam değerlerini değiştirme.
+		***İşlem düzeyi belirtecini değiştirme.
+		***Dosyaları ve dizinleri geri yükleme.
+		***Dosyaların ve diğer nesnelerin sahipliğini alma.
+
+Bu ilke ayarını yapılandırırsanız, hassas ayrıcalık isteklerinde bulunulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı istekleri, Hata denetimleri de başarısız istekleri kaydeder.
+
+Bu ilke ayarını yapılandırmazsanız, hassas ayrıcalık isteklerinde bulunulduğunda hiçbir denetim olayı oluşturulmaz.
+
+Hacim: Yüksek.
+
+_*Gerekçe:*_
+
+Bu ayarın yapılması, hassas ayrıcalık isteklerinde bulunanların ve bulunmaya çalışanların görülebilmesine olanak sağlar.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Ayrıcalık Kullanımı\Hassas Ayrıcalık Kullanımını Denetle
+
+_*Etki:*_
+
+Bu ayar yapılırsa, başarılı ve başarısız girişimler kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
+
+
+
+
 #####1.2.1.3 Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı
 ######1.2.1.3.1 Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı
 #######1.2.1.3.1.1 Windows Güvenlik Duvarı Özellikleri
 ########1.2.1.3.1.1.1 Özel Profil
-_adımlar buraya gelecek_
-########1.2.1.3.1.1.2 Ortak Profil
-**''i '' yap**
+
+
+
+**'Windows Güvenlik Duvarı Özellikleri: Özel Profil: Tek noktaya yayın yanıtına izin ver'i 'Hayır' yap**
 
 _*Tanım:*_
 
-sdf
+Çok noktaya yayın veya yayın ağ trafiği için tek noktaya yayın yanıtına izin verir.
 
 _*Gerekçe:*_
 
-asd
+Bir saldırgan unicast veya multicast mesajlarına zararlı içerik ile cevap verebilir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Hayır* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Özel Profil\Ayarlar\Tek noktaya yayın yanıtına izin ver
+
+_*Etki:*_
+
+Bu ayar yapılırsa, Windows Güvenlik Duvarı tüm unicast yanıtları engelleyecektir.
+
+
+
+########1.2.1.3.1.1.2 Ortak Profil
+
+
+
+
+**'Windows Güvenlik Duvarı Özellikleri: Ortak Profil: Gelen bağlantılar'ı 'Engelle' yap**
+
+_*Tanım:*_
+
+Windows Firewall'un herhangi bir kural ile eşleşmeyen bir gelen bağlantıyı ne yapacağını ayarlar.Varsayılan olarak bu bağlantılar (eğer bu bağlantıya özel bir kural yok ise) bloke edilir.
+
+_*Gerekçe:*_
+
+Bu yapılandırma yapılmazsa, bir saldırgan ağ servislerindeki zayıflıkları kullanarak daha kolay bir şekilde uzaktan bu bilgisayara erişebilir.
+
+_*İyileştirme:*_
+
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Engelle (Varsayılan)* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Ortak Profil\Durum\Gelen bağlantılar
+
+_*Etki:*_
+
+Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı tanınmayan gelen bağlantıları engelleyecektir.
+
 
 ########1.2.1.3.1.1.3 Etki Alanı Profili
-**''i '' yap**
+
+
+
+**'Windows Güvenlik Duvarı Özellikleri: Etki Alanı Profil: Güvenlik duvarı durumu'nu 'Açık (önerilen)' yap**
 
 _*Tanım:*_
 
-sdf
+Windows Firewall'un bu etki alanı profili için çalışıp çalışmayacağı belirtilir.
 
 _*Gerekçe:*_
 
-asd
+Bu yapılandırma yapılmazsa, bir saldırgan ağ servislerindeki zayıflıkları kullanarak daha kolay bir şekilde bu bilgisayara erişebilir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Açık (önerilen)* seçeneğini seçiniz.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Etki Alanı Profil\Durum\Güvenlik duvarı durumu
+
+_*Etki:*_
+
+Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı bu etki alanı profili için çalışır durumda olacaktır.
+
 
 #####1.2.1.4 Hesap İlkeleri
 ######1.2.1.4.1 Hesap Kilitleme İlkesi
-**''i '' yap**
+
+**'Hesap Kilitleme Süresi'ni '15 (ya da daha büyük)' yap**
 
 _*Tanım:*_
 
-sdf
+Bu güvenlik ayarı, kilitlenmiş bir hesabın otomatik olarak kilidi açılmazdan önce kilitli kalacağı süreyi dakika cinsinden saptar. Kullanılabilir aralık 0 - 99.999 dakika arasıdır. Hesap kilitleme süresini 0 olarak ayarlarsanız, yönetici açıkça kilidini açana kadar hesap kilitli kalır.
+
+Bir hesap kilitleme eşiği tanımlanırsa, hesap kilitleme süresi sıfırlama süresine eşit veya ondan büyük olmalıdır.
+
+Varsayılan: Yoktur, çünkü bu ilke ayarının yalnızca bir Hesap kilitleme eşik değeri belirtilmişse anlamı vardır.
 
 _*Gerekçe:*_
 
-asd
+Bu yapılandırma yapılmazsa, bir saldırgan sürekli oturum açmaya çalışarak bir DoS saldırısı yapabilir. Ya da sözlük saldırısı gibi tekniklerle parola elde etmeye çalışabilir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarı *15* ya da daha fazla bir değere ayarlayınız.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Hesap Kilitleme İlkesi\Hesap Kilitleme Süresi
+
+_*Etki:*_
+
+Bu ayarı *0* yaparak sadece yöneticinin gelerek o bilgisayarın kilidini açması sağlanabilir. Ancak başta çok mantıklı gibi görünen bu önlem, uzun dönemde yardım masasının çok yorulmasına neden olabilir.
+
+
 
 ######1.2.1.4.2 Parola İlkesi
-**''i '' yap**
+
+**'En Kısa Parola Uzunluğu'nu '14' yap**
 
 _*Tanım:*_
 
-sdf
+Bu güvenlik ayarı, bir kullanıcı hesabı parolasının içerebileceği en az karakter sayısını saptar. 1 - 14 karakter arası bir değer ayarlayabilirsiniz; karakter sayısını 0 olarak ayarlayarak da parolanın hiç gerekmemesini sağlayabilirsiniz.
+
+Varsayılan:
+
+**Etki alanı denetleyicilerinde 7.
+**Tek başına sunucularda 0.
+
+Not: Varsayılan olarak, üye bilgisayarlar kendi etki alanı denetleyicilerinin yapılandırmasına uyar.
 
 _*Gerekçe:*_
 
-asd
+Uzun parola kullanımı kaba kuvvet saldırılarını veya sözlük saldırılarını kesin bir biçimde engellemese de bu saldırıların başarı ihtimallerini düşürecektir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarı *14*e ayarlayınız.
+
+Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Parola İlkesi\En kısa parola uzunluğu
+
+_*Etki:*_
+
+Çok uzun parola gereksinimleri, insanların bu parolaları hatırlaması zor olacağı için bu parolaları bir yere yazma veya unutma ihtimallerini artırmaktadır. Bu nedenle minimum uzunluk ne çok kısa ne de çok uzun olmalıdır.
 
 ##2. Kullanıcı Yapılandırması
 ###2.1 Yönetim Şablonları
 ####2.1.1 Windows Bileşenleri
 #####2.1.1.1 Ek Yöneticisi
-**''i '' yap**
+
+
+**'Ekleri açarken virüsten koruma programlarını bilgilendir'i 'Etkin' yap**
 
 _*Tanım:*_
 
-sdf
+Bu ilke ayarı, kayıtlı virüsten koruma programlarını bilgilendirme davranışını yönetmenize izin verir. Birden çok program kayıtlı ise, tümü bilgilendirilir. Kayıtlı virüsten koruma programı, dosyalar bilgisayarın e-posta sunucusuna geldiğinde erişim sırasında denetim ve dosya taraması gerçekleştiriyorsa, ilerideki çağrılar gereksiz olur. 
+
+Bu ilkeyi etkinleştirirseniz, Windows kullanıcı dosya ekini açtığında, kayıtlı virüsten korunma programına dosyayı taramasını söyler. Virüsten koruma programı başarısız olursa, ekin açılması engellenir.
+
+Bu ilkeyi devre dışı bırakırsanız, Windows dosya ekleri açıldığında, kayıtlı virüsten koruma programını çağırmaz.
+
+Bu ilkeyi yapılandırmazsanız, Windows dosya ekleri açıldığında, kayıtlı virüsten koruma programını çağırmaz.
 
 _*Gerekçe:*_
 
-asd
+Erişim sırasında antivirüs programları eklentiyi taramazsa daha sonra bu dosyayı tarayacak fırsatı bulamadan dosya içerisindeki kötü niyetli yazılım vs. aktive olabilir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
+
+Kullanıcı Yapılandırması\Windows Bileşenleri\Ek Yöneticisi\Ekleri açarken virüsten koruma programlarını bilgilendir
+
+_*Etki:*_
+
+Bu ayar yapılandırıldığında, tüm indirilen dosyalar ve tüm e-mail eklentileri antivirüs tarafından taranacaktır.
+
 
 ####2.1.2 Denetim Masası
 #####2.1.2.1 Kişiselleştirme
