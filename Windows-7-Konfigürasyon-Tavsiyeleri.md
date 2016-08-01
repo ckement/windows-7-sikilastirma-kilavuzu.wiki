@@ -1270,7 +1270,7 @@ Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Parola İlkes
 
 **Etki:**
 
-Çok uzun parola gereksinimleri, insanların bu parolaları hatırlaması zor olacağı için bu parolaları bir yere yazma veya unutma ihtimallerini artırmaktadır. Bu nedenle minimum uzunluk ne çok kısa ne de çok uzun olmalıdır.
+Çok uzun parola gereksinimleri, insanların bu parolaları hatırlaması zor olacağı için bu parolaları bir yere yazma veya unutma ihtimallerini artırmaktadır. Minimum uzunluk değeri bunlar göz önünde bulundurularak ayarlanmalıdır.
 
 ##2. Kullanıcı Yapılandırması
 ###2.1 Yönetim Şablonları
