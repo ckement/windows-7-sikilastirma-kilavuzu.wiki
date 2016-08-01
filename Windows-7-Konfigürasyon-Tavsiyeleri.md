@@ -14,24 +14,24 @@ Bu ilke ayarı bir Güvenilir Platform Modülü (TPM) başlatma PIN'i için en k
 Bu ilke ayarını etkinleştirirseniz, başlatma PIN'i ayarlanırken en az belirli bir sayıda rakam kullanılmasını isteyebilirsiniz.
 Bu ilke ayarını devre dışı bırakır veya yapılandırmazsanız, kullanıcılar uzunluğu 4 ile 20 rakam arasında olan bir başlatma PIN'i yapılandırabilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bitlocker PIN için F1-F10 tuşlarının kullanılmasını gerektirir. Bu da PIN'in her hanesi için 10 olasılık demektir. Uzun olmayan bir PIN kullanımı, saldırganın doğru PIN'i tahmin etme ihtimalini artırır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *7*'yi seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\BitLocker Drive Encryption\İşletim Sistemi Sürücüleri\En kısa PIN uzunluğunu başlangıç için yapılandır
 
-_*Etki:*_
+**Etki:**
 
 Yoktur.
 
 ######1.1.1.1.2 Sabit Veri Sürücüleri
 **'Sabit veri sürücüleri için parola kullanımını yapılandır'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı BitLocker ile korunan sabit veri sürücülerinde parola istenip istenmeyeceğini belirtir. Parola kullanılmasına izin vermeyi seçerseniz, parola kullanılmasını isteyebilir, parolaya karmaşıklık gereksinimleri dayatabilir ve parola için bir uzunluk alt sınırı yapılandırabilirsiniz. Karmaşıklık gereksiniminin devreye girmesi için Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Hesap İlkeleri\Parola İlkesi\ konumunda bulunan "Parola, karmaşıklık gereksinimlerini karşılamalıdır" Grup İlkesi ayarının da ayrıca etkinleştirilmesi gerekir.
         
@@ -49,24 +49,24 @@ Bu ilke ayarını yapılandırmazsanız, parolalar, parola karmaşıklık gereks
 
 Not: FIPS uyumluluğu etkinleştirilirse parola kullanılamaz. Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Yerel İlkeler\Güvenlik Seçenekleri konumundaki "Sistem kriptografisi: Şifreleme, karma değerler ve imzalama için FIPS uyumlu algoritmaları kullan" ilke ayarı FIPS uyumluluğunun etkinleştirilip etkinleştirilmediğini belirtir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Sözlük saldırısı kullanılarak, bir sürücünün kilidini açacak şifre elde edilebilir. Bu tip BitLocker şifreleri TPM tarafından sağlanan sözlük saldırılarına karşı korunma özelliğine sahip olmadığından, brute-force saldırılarına karşı bir mekanizma bulunmamaktadır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\BitLocker Drive Encryption\Sabit Veri Sürücüleri\Sabit veri sürücüleri için parola kullanımını yapılandır
 
-_*Etki:*_
+**Etki:**
 
 BitLocker'ı konfigüre ederken şifre opsiyonu devre dışı olacaktır.
 
 ######1.1.1.1.3 Çıkarılabilir Veri Sürücüleri
 **'Çıkarılabilir veri sürücülerinde akıllı kart kullanımını yapılandır'ı 'Etkin:Seçili' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı bir bilgisayardaki BitLocker ile korunan çıkarılabilir veri sürücülerine kullanıcı erişiminde kimlik doğrulama için akıllı kartlar kullanılıp kullanılamayacağını belirtmenize izin verir.
 
@@ -78,24 +78,24 @@ Bu ilke ayarını devre dışı bırakırsanız, kullanıcıların BitLocker ile
 
 Bu ilke ayarını yapılandırmazsanız, BitLocker ile korunan çıkarılabilir bir sürücüye kullanıcı erişimi kimlik doğrulamasında akıllı kartlar kullanılabilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bir sürücü, erişim için gerekli bilgiler elde edilerek açığa çıkartılabilir. Örneğin, şifre tahmin edilebilir, ya da otomatik olarak kilidi açılan sürücüler bilgisayar ile birlikte kaybolabilir ya da çalınabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümündeki kutuyu seçili hale getiriniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\BitLocker Drive Encryption\Çıkarılabilir Veri Sürücüleri\Çıkarılabilir veri sürücülerinde akıllı kart kullanımını yapılandır
 
-_*Etki:*_
+**Etki:**
 
 Kullanıcılar sürücüye erişmek için smart kart okuyucusuna ihtiyaç duyacaklardır. PKI altyapısı da gerekecektir.
 
 #####1.1.1.2 Otomatik Kullan İlkeleri
 **'Otomatik çalıştır özelliğini kapat'ı 'Etkin:Tüm sürücüler' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Otomatik çalıştır özelliğini kapatır.
 
@@ -111,16 +111,16 @@ Bu ayar diğer sürücü türlerinde Otomatik çalıştır özelliğini devre d�
 
 Not: Bu ilke hem Bilgisayar Yapılandırması hem de Kullanıcı Yapılandırması klasörlerinde görünür. Ayarlarda çakışma varsa, Bilgisayar Yapılandırması içindeki ayarlar Kullanıcı Yapılandırması içindeki ayarlardan önce gelir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Saldırgan bu özelliği bilgisayarda bir program çalıştırarak bilgisayara ya da bilgisayar içindeki veriye zarar vermek için kullanabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *Tüm sürücüler*i seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Otomatik kullan ilkeleri\Otomatik çalıştır özelliğini kapat
-_*Etki:*_
+**Etki:**
 
 Kullanıcılar çıkarılabilir sürücüdeki setup ya da kurulum dosyalarını manuel olarak çalıştırmak zorunda kalacaklardır.
 
@@ -129,7 +129,7 @@ Kullanıcılar çıkarılabilir sürücüdeki setup ya da kurulum dosyalarını 
 
 **'En Fazla Günlük Boyutu (KB)'nu 'Etkin:32768' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, kilobayt olarak en fazla günlük dosyası boyutunu belirtir.
 
@@ -137,24 +137,24 @@ Bu ilke ayarını etkinleştirirseniz, günlük dosyasının en büyük boyutunu
 
 Bu ilke ayarını devre dışı bırakırsanız veya yapılandırmazsanız, günlük dosyasının en fazla boyutu, yerel yapılandırma değeri olarak ayarlanır. Bu değer, yerel yönetici tarafından günlük özellikleri iletişim kutusu kullanılarak değiştirilebilir ve varsayılan olarak 20 megabayttır.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *32768* seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Uygulama\En Fazla Günlük Boyutu(KB)
 
-_*Etki:*_
+**Etki:**
 
 Olay günlükleri dolduğu zaman, kayıt yapmayı durdurur ya da daha eski kayıtları silerek yenilerini üzerine yazar. Bu ayarı yaparak saldırganın yaptıklarının izinin silinmesinin önüne geçilmiş olur.
 
 
 **'Eski olayları kullan'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, günlük dosyası en fazla boyutuna eriştiğinde Olay Günlüğü davranışını denetler.
 
@@ -164,17 +164,17 @@ Bu ilke ayarı devre dışı bırakıldığında ve günlük dosyası en fazla b
 
 Not: Eski olaylar, "Dolduğunda, günlüğü otomatik olarak yedekle" ilkesi ayarına göre kullanılabilir veya kullanılamaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer yeni olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Uygulama\Eski olayları kullan
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olaylar eski olayların üzerine yazılarak kaydedilmeye devam eder.
 
@@ -184,7 +184,7 @@ Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olayl
 
 **'En Fazla Günlük Boyutu (KB)'nu 'Etkin:32768' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, kilobayt olarak en fazla günlük dosyası boyutunu belirtir.
 
@@ -192,24 +192,24 @@ Bu ilke ayarını etkinleştirirseniz, günlük dosyasının en büyük boyutunu
 
 Bu ilke ayarını devre dışı bırakırsanız veya yapılandırmazsanız, günlük dosyasının en fazla boyutu, yerel yapılandırma değeri olarak ayarlanır. Bu değer, yerel yönetici tarafından günlük özellikleri iletişim kutusu kullanılarak değiştirilebilir ve varsayılan olarak 20 megabayttır.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *32768* seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Güvenlik\En Fazla Günlük Boyutu(KB)
 
-_*Etki:*_
+**Etki:**
 
 Olay günlükleri dolduğu zaman, kayıt yapmayı durdurur ya da daha eski kayıtları silerek yenilerini üzerine yazar. Bu ayarı yaparak saldırganın yaptıklarının izinin silinmesinin önüne geçilmiş olur.
 
 
 **'Eski olayları kullan'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, günlük dosyası en fazla boyutuna eriştiğinde Olay Günlüğü davranışını denetler.
 
@@ -219,17 +219,17 @@ Bu ilke ayarı devre dışı bırakıldığında ve günlük dosyası en fazla b
 
 Not: Eski olaylar, "Dolduğunda, günlüğü otomatik olarak yedekle" ilkesi ayarına göre kullanılabilir veya kullanılamaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer yeni olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Güvenlik\Eski olayları kullan
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olaylar eski olayların üzerine yazılarak kaydedilmeye devam eder.
 
@@ -240,7 +240,7 @@ Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olayl
 
 **'En Fazla Günlük Boyutu (KB)'nu 'Etkin:32768' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, kilobayt olarak en fazla günlük dosyası boyutunu belirtir.
 
@@ -248,24 +248,24 @@ Bu ilke ayarını etkinleştirirseniz, günlük dosyasının en büyük boyutunu
 
 Bu ilke ayarını devre dışı bırakırsanız veya yapılandırmazsanız, günlük dosyasının en fazla boyutu, yerel yapılandırma değeri olarak ayarlanır. Bu değer, yerel yönetici tarafından günlük özellikleri iletişim kutusu kullanılarak değiştirilebilir ve varsayılan olarak 20 megabayttır.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçerek *Seçenekler* bölümünde *32768* seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Sistem\En Fazla Günlük Boyutu(KB)
 
-_*Etki:*_
+**Etki:**
 
 Olay günlükleri dolduğu zaman, kayıt yapmayı durdurur ya da daha eski kayıtları silerek yenilerini üzerine yazar. Bu ayarı yaparak saldırganın yaptıklarının izinin silinmesinin önüne geçilmiş olur.
 
 
 **'Eski olayları kullan'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, günlük dosyası en fazla boyutuna eriştiğinde Olay Günlüğü davranışını denetler.
 
@@ -275,17 +275,17 @@ Bu ilke ayarı devre dışı bırakıldığında ve günlük dosyası en fazla b
 
 Not: Eski olaylar, "Dolduğunda, günlüğü otomatik olarak yedekle" ilkesi ayarına göre kullanılabilir veya kullanılamaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer yeni olaylar kaydedilmezse sistem problemlerinin ya da kötü niyetli kullanıcıların aktivitelerinin belirlenmesi zorlaşabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Olay Günlüğü Hizmeti\Sistem\Eski olayları kullan
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olaylar eski olayların üzerine yazılarak kaydedilmeye devam eder.
 
@@ -295,7 +295,7 @@ Bu ayar yapıldıktan sonra log dosyası maksimum boyutuna erişirse, yeni olayl
 
 **'Uzak Kabuk Erişimine İzin Ver'i 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Uzak kabuklara erişimi yapılandırır.
 
@@ -303,17 +303,17 @@ Bu ilke ayarını etkinleştirir ve Yanlış olarak ayarlarsanız, sunucu yeni u
 
 Bu ilke ayarını devre dışı bırakırsanız veya yapılandırmazsanız, yeni uzak kabuk bağlantılarına izin verilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Etkinleştirilen her özellik bir saldırı yolunu açar, iç ağa doğru erişimi açan özellikler ise özellikle risklidir. O yüzden bu özelliği sadece güvenilir ağlarda kullanın ve mümkünse ek olarak IPsec gibi güvenlik önlemleri alın.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Windows Uzak Kabuk\Uzak Kabuk Erişimine İzin Ver
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarı etkinleştirdiğinizde tüm desteklenen kabuklardan script ve emirlerin gerçekleştirilmesine izin verilir.
 
@@ -323,21 +323,21 @@ Bu ayarı etkinleştirdiğinizde tüm desteklenen kabuklardan script ve emirleri
 
 **'Internet Explorer için Veri Yürütme Engellemesini kapat'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Veri yürütme engellemesinin devre dışı bırakılması bazı eski eklenti uygulamaların Explorer'ı sonlandırmadan çalışmasını sağlar.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Veri Yürütme Engellemesi sistem sadece dosya saklamayı beklerken bir kodun çalıştırılmasını engelleyerek bazı saldırı çeşitlerinin bilgisayar üzerindeki risklerini azaltır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Windows Gezgini\Internet Explorer için Veri Yürütme Engellemesini kapat
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarın yapılandırılması Windows Explorer'ın bazı plug-in özelliklerinin çalışmasını engelleyebilir.
 
@@ -346,7 +346,7 @@ Bu ayarın yapılandırılması Windows Explorer'ın bazı plug-in özelliklerin
 
 **'Yükseltme işleminde yönetici hesaplarını numaralandır'ı 'Devre Dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Varsayılan olarak, çalışan bir uygulama yükseltilmeye çalışılırken yönetici hesapları görüntülenmez. 
 
@@ -354,17 +354,17 @@ Bu ilke ayarını etkinleştirirseniz, makinedeki tüm yönetici hesapları gör
 
 Bu ilke ayarını devre dışı bırakırsanız, kullanıcıların yükseltme için her zaman kullanıcı adı ve parola yazmaları gerekir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Kullanıcılar bir çok yönetici hesabının ismini görmüş olur, bu durum da yönetici hesaplarının şifrelerini kırmaya çalışan kötü niyetli kullanıcının işini biraz daha kolaylaştırmış olur.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Kimlik Bilgileri Kullanıcı Arabirimi\Yükseltme işleminde yönetici hesaplarını numaralandır
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarın etkinleştirilmesi durumunda yönetici kullanıcılar kullanıcı adlarını listeden seçerek sadece şifrelerini girer. Bu ayarın devre dışı bırakılması durumunda bu kullanıcılar her zaman kullanıcı adı ve şifre girmek durumunda kalır.
 
@@ -376,7 +376,7 @@ Bu ayarın etkinleştirilmesi durumunda yönetici kullanıcılar kullanıcı adl
 
 **'Bağlantı sağlandığında her zaman parola sor'u 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Uzak Masaüstü Hizmetleri bağlantı sırasında istemciden her zaman parola isteyip istemediğini belirtir. 
 
@@ -394,17 +394,17 @@ Bu ilke ayarını etkinleştirirseniz, makinedeki tüm yönetici hesapları gör
 
 Bu ilke ayarını devre dışı bırakırsanız, kullanıcıların yükseltme için her zaman kullanıcı adı ve parola yazmaları gerekir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Eğer Uzak Masaüstü her seferinde şifre sormazsa, kötü niyetli birisi uzak masaüstü erişimi olan birinin bilgisayarını fiziksel olarak ele geçirip şifreyi bilmesine gerek kalmadan Uzak Masaüstüne bağlanabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Uzak Masaüstü Hizmetleri\Uzak Masaüstü Oturumu Ana Bilgisayarı\Güvenlik\Bağlantı sağlandığında her zaman parola sor
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarın etkinleştirilmesi durumunda yönetici kullanıcılar kullanıcı adlarını listeden seçerek sadece şifrelerini girer. Bu ayarın devre dışı bırakılması durumunda bu kullanıcılar her zaman kullanıcı adı ve şifre girmek durumunda kalır.
 
@@ -414,7 +414,7 @@ Bu ayarın etkinleştirilmesi durumunda yönetici kullanıcılar kullanıcı adl
 
 **'Sürücü yeniden yönlendirmesine izin verme'yi 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Uzak Masaüstü Hizmetleri oturumunda (sürücü yeniden yönlendirme) istemci sürücülerinin eşlenmesinin engellenip engellenmeyeceğini belirtir. 
 
@@ -426,17 +426,17 @@ Durum Devre Dışı olarak ayarlanırsa, istemci sürücüsü yeniden yönlendir
 
 Durum Yapılandırılmadı olarak ayarlanırsa, Grup İlkesi düzeyinde istemci sürücüsü yeniden yönlendirmesi belirtilmez. Ancak, Uzak Masaüstü Oturumu Ana Bilgisayarı Yapılandırma aracını kullanarak bir yönetici istemci sürücüsü yeniden yönlendirmesini devre dışı bırakabilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu yapılandırmanın yapılmaması durumunda Terminal Sunucusu oturumundaki veriler hiçbir kullanıcı etkileşimi olmadan kullanıcının bilgisayarına yönlendirilebilirdi.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Uzak Masaüstü Hizmetleri\Uzak Masaüstü Oturumu Ana Bilgisayarı\Aygıt ve Kaynak Yeniden Yönlendirilmesi\Sürücü yeniden yönlendirmesine izin verme
 
-_*Etki:*_
+**Etki:**
 
 Sürücü yeniden yönlendirmesi engellenecektir.
 
@@ -446,7 +446,7 @@ Sürücü yeniden yönlendirmesi engellenecektir.
 
 **'Parolaların kaydedilmesine izin verme'yi 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Parolaların, Uzak Masaüstü Bağlantısından bu bilgisayarda kaydedilip edilemeyeceğini denetler.
 
@@ -454,17 +454,17 @@ Bu ayarı etkinleştirirseniz, Uzak Masaüstü Bağlantısında parola kaydetme 
 
 Bu ayarı devre dışı bırakır veya yapılandırmazsanız, kullanıcı Uzak Masaüstü Bağlantısını kullanarak parolaları kaydedebilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bilgisayara fiziksel erişimi sağlayan bir saldırgan, bu bilgisayarda kaydedilmiş olan şifrelere ulaşabilir, ve bu şekilde daha fazla Ana bilgisayara erişebilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\Uzak Masaüstü Hizmetleri\Uzak Masaüstü Bağlantısı İstemcisi\Parolaların kaydedilmesine izin verme
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarın yapılandırılması sonrasında, Terminal Hizmetleri'nde şifreyi kaydetme checkbox'ı etkin olmayacak, böylece kullanıcılar şifrelerini kaydedemeyecektir.
 
@@ -473,7 +473,7 @@ Bu ayarın yapılandırılması sonrasında, Terminal Hizmetleri'nde şifreyi ka
 
 **'Bilgisayarın bir ev grubuna katılmasını önle'yi ayarla**
 
-_*Tanım:*_
+**Tanım:**
 
 Varsayılan olarak kullanıcılar bilgisayarlarını bir ev grubuna veya ev ağına ekleyebilir.
 
@@ -485,17 +485,17 @@ Bu ilke ayarı varsayılan olarak yapılandırılmamıştır.
 
 Bu ilkenin devreye girmesi için bilgisayarı yeniden başlatmanız gerekir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Varsayılan olarak etki alanına katılmış bilgisayarlar bir EvGrubu'na katılabilir. Etki alanına katılmış bir bilgisayardaki kaynaklar EvGrubu ile paylaşılamıyor olsa da, etki alanına katılmış bir bilgisayardan bilgiler EvGrubu'ndaki diğer bilgisayarlara sızabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. Şirketinizin veya kuruluşunuzun güvenlik ve operasyonel gereklerine uygun bir seçenek (Etkin veya Devre dışı) seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Windows Bileşenleri\EvGrubu\Bilgisayarın bir ev grubuna katılmasını önle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar Etkin yapılırsa, yazıcı gibi ortak kullanılan cihazlar, EvGrubu'nun avantajlarından ve fonksiyonelliğinden yararlanamayacaktır.
 
@@ -506,7 +506,7 @@ Bu ayar Etkin yapılırsa, yazıcı gibi ortak kullanılan cihazlar, EvGrubu'nun
 
 **'Bilgisayar Uyandığında Parola İste'yi 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Sistem uykudan devam ettiğinde kullanıcıdan parola istenip istenmeyeceğini belirtir. 
 
@@ -514,17 +514,17 @@ Bu ilke ayarını etkinleştirirseniz veya yapılandırmazsanız, sistem uykudan
 
 Bu ilke ayarını devre dışı bırakırsanız, sistem uykudan devam ettiğinde kullanıcıdan parola istenmez.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu yapılandırma yapıldıktan sonra uyku durumundaki bilgisayarı uyandıran herkes sisteme erişmek için oturum açma bilgilerini girmek durumunda kalacaktır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\Güç Yönetimi\Uyku Ayarları\Bilgisayar Uyandığında Parola İste
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar Etkin yapılırsa, bilgisayar uykudan uyandığında parola isteyecektir.
 
@@ -535,7 +535,7 @@ Bu ayar Etkin yapılırsa, bilgisayar uykudan uyandığında parola isteyecektir
 
 **'HTTP üzerinde yazdırmayı kapat'ı 'Devre dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu istemciden HTTP üzerinden yazdırmaya izin verilip verilmeyeceğini belirtir.
 
@@ -549,17 +549,17 @@ Bu ayarı devre dışı bırakır veya yapılandırmazsanız; kullanıcılar, HT
 
 Ayrıca, Bilgisayar Yapılandırması/Yönetim Şablonları/Yazıcılar içindeki "Web tabanlı yazdırma" ayarlarına bakınız.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu servis ile HTTP üzerinden göderilen veri güvenli bir şekilde taşınmamaktadır. Bu yüzden kötü niyetli kullanıcılar tarafından bu bilgiler elde edilebilir. Özellikle şirketlerde bu yüzden bu servis kullanılmamaktadır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\İnternet İletişim Yöntemi\İnternet İletişimi Ayarları\HTTP üzerinde yazdırmayı kapat
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, bilgisayar HTTP üzerinden internet yazıcılarına erişemeyecektir. Bu ayar sadece internet yazıcısı servisinin istemci tarafını etkilemektedir. Nasıl ayarlandıysa ayarlansın bir bilgisayar internet yazıcı sunucusu olarak çalışabilir.
 
@@ -568,7 +568,7 @@ Bu ayar yapılırsa, bilgisayar HTTP üzerinden internet yazıcılarına erişem
 
 **'RPC Bitiş Noktası Eşleyicisi İstemci Kimlik Doğrulaması'nı 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ayarın etkinleştirilmesi, bitiş noktasının çözümlenmesi gereken RPC çağrısı kimlik doğrulama bilgileri içerdiği sürece, Bitiş Noktası Eşleyicisi Hizmeti'yle iletişim kurması gereken RPC İstemcilerini kimlik doğrulama yapmaya yönlendirir.
 
@@ -578,17 +578,17 @@ Varsayılan olarak, RPC İstemcileri sunucunun bitiş noktasını isterken, RPC 
 
 Not: Bu ilke, sistem yeniden başlatılıncaya kadar uygulanmaz. 
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 RPC servislerine anonim erişim, yetkisi olmayan kullanıcılara bilgi aktarımına sebep olabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\Uzaktan Yordam Çağrısı\RPC Bitiş Noktası Eşleyicisi İstemci Kimlik Doğrulaması
 
-_*Etki:*_
+**Etki:**
 
 RPC kullanıcıları ilgili RPC servisi ile iletişime geçmeden önce kimlik doğrulamaya zorlanacaktır. Bu da RPC'ye anonim erişimin mümkün olmaması demektir.
 
@@ -598,7 +598,7 @@ RPC kullanıcıları ilgili RPC servisi ile iletişime geçmeden önce kimlik do
 
 **'Uzaktan Yardım Sunma'yı 'Devre dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, bu bilgisayarda İstenmeyen Uzaktan Yardım'ı (Uzaktan Yardım Öner) etkinleştirmenize veya devre dışı bırakmanıza olanak tanır.
 
@@ -619,17 +619,17 @@ Yardımcılar listesini yapılandırmak için "Göster"i tıklatın. Açılan pe
 Bu ilkeyi etkinleştirirseniz, Uzaktan Yardım iletişimlerine izin vermek üzere güvenlik duvarı özel durumlarını da etkinleştirmelisiniz. İstenmeyen Uzaktan Yardım (Uzaktan Yardım Öner) için gereken güvenlik duvarı özel durumları çalıştırdığınız Windows sürümüne bağlıdır.
 
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Kullanıcı kötü niyetli biri tarafından kandırılarak Uzaktan Yardım servisi başlatabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\Uzaktan Yardım\Uzaktan Yardım Sunma
 
-_*Etki:*_
+**Etki:**
 
 Yardım masası, destek personeli vs. proaktif bir şekilde Uzaktan Yardım öneremeyeceklerdir. Ancak kullanıcı isterse Uzaktan Yardım servisi isteyebilir.
 
@@ -639,7 +639,7 @@ Yardım masası, destek personeli vs. proaktif bir şekilde Uzaktan Yardım öne
 
 **'Uzaktan Yardım Sunma'yı 'Devre dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Kayıt defteri ilkelerinin ne zaman güncelleştirileceğini belirler.
 
@@ -653,17 +653,17 @@ Bu ayarı etkinleştirirseniz, seçenekleri değiştirmek için sağlanan deneti
 
 "Grup İlkesi nesneleri değişmemişse bile işle" seçeneği, ilkeleri değişmemiş olsalar bile güncelleştirir ve yeniden uygular. Birçok ilke uygulaması, yalnızca değiştiklerinde güncelleştirildiklerini belirtir. Ancak, değişmeyen ilkeleri güncelleştirmek isteyebilirsiniz (kullanıcının bir ayarı değiştirmesi durumunda istenen ayarı yeniden uygulamak gibi).
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Yetkisiz yapılan yerel değişiklikler var ise bunun Grup İlkeleri ile değiştirilmesini sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\Grup İlkesi\Kayıt defteri ilkesini işleme
 
-_*Etki:*_
+**Etki:**
 
 Grup ilkeleri her değiştiğinde ilgili bilgisayarda da güncellenecektir. Bu da performansa küçük de olsa bir etkide bulunabilir.
 
@@ -674,7 +674,7 @@ Grup ilkeleri her değiştiğinde ilgili bilgisayarda da güncellenecektir. Bu d
 
 **'Bir kez çalıştır listesini işletme'yi 'Devre dışı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Özelleştirilmiş bir defa çalıştırma listelerini göz ardı eder.
 
@@ -690,17 +690,17 @@ Not: Özelleştirilmiş bir defa çalıştırma listeleri kayıt defterinin HKEY
 
 Ayrıca bkz. "Bilinen çalıştırma listesini işletme" ayarı.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Kötü niyetli kullanıcı bir kez çalıştır listesini kullanarak bir program çalıştırabilir ve diğer Windows istemcilerinin güvenliğini tehlikeye düşürebilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Devre dışı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Yönetim Şablonları\Sistem\Oturum Açma\Bir kez çalıştır listesini işletme
 
-_*Etki:*_
+**Etki:**
 
 Bu konfigürasyon bazı programların (Internet Explorer gibi) düzgün çalışmasını engelleyebilir.
 
@@ -714,7 +714,7 @@ Bu konfigürasyon bazı programların (Internet Explorer gibi) düzgün çalış
 
 **'Kullanıcı Hesabı Denetimi: Uygulama yüklemelerini algıla ve yükseltme isteminde bulun'u 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Kullanıcı Hesabı Denetimi: Uygulama yüklemelerini algıla ve yükseltme isteminde bulun
 
@@ -726,17 +726,17 @@ Seçenekler şunlardır:
 
 • Devre Dışı: (Kuruluş için varsayılan) Uygulama yüklemesi paketleri algılanmaz ve yükseltme istenmez. Standart kullanıcı masaüstleri çalıştıran ve Grup İlkesi Yazılım Yüklemesi veya Sistem Yönetim Sunucusu (SMS) gibi temsilcili yükleme teknolojilerini kullanan kuruluşların bu ilkeyi devre dışı bırakması gerekir. Bu durumda, yükleyici algılaması gereksizdir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Kötü niyetli bir yazılım çalıştırılmaya izin verildikten sonra kendi kendini kurmaya çalışabilir. Bu ayar bunun kullanıcı tarafından fark edilmesini sağlayacaktır.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Güvenlik Seçenekleri\Yerel İlkeler\Güvenlik Seçenekleri\Kullanıcı Hesabı Denetimi: Uygulama yüklemelerini algıla ve yükseltme isteminde bulun
 
-_*Etki:*_
+**Etki:**
 
 Kullanıcıların bir program yüklemek için yönetici şifrelerini bilmeleri gerekecektir.
 
@@ -747,7 +747,7 @@ Kullanıcıların bir program yüklemek için yönetici şifrelerini bilmeleri g
 
 **'Uzak Masaüstü Hizmetleri üzerinden oturum açmaya izin ver'i ayarla**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu güvenlik ayarı, hangi kullanıcıların veya grupların Uzak Masaüstü Hizmetleri istemcisi olarak oturum açma izni olduğunu belirler.
 
@@ -760,17 +760,17 @@ Etki alanı denetleyicilerinde: Administrators.
 
 Service Pack 2 ile güncelleştirilmemiş Windows 2000 bilgisayarları üzerinde bu ayarın bir etkisi olmaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Varsayılan durumda her hesap Terminal Hizmetleri üzerinden bilgisayarın uzak konsoluna bağlanabilir. Eğer bu kullanıcı hakkını sadece bilgisayarın konsoluna bağlanması gereken kullanıcılara atamazsanız, yetkisiz kullanıcılar bilgisayar üzerinde kötü niyetli yazılımlar çalıştırabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili kullanıcıları/grupları buraya ekleyiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Kullanıcı hakları ataması\Uzak Masaüstü Hizmetleri üzerinden oturum açmaya izin ver
 
-_*Etki:*_
+**Etki:**
 
 Tüm gerekli kullanıcıların/grupların bu yetkiye sahip olduğuna emin olmak gerekir.
 
@@ -782,7 +782,7 @@ Tüm gerekli kullanıcıların/grupların bu yetkiye sahip olduğuna emin olmak 
 
 **'Sistem Bütünlüğünü Denetle'yi 'Başarı ve Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, güvenlik alt sisteminin bütünlüğünü ihlal eden aşağıdaki gibi olayları denetlemenize olanak tanır:
 	Denetim sistemindeki bir sorundan dolayı olay günlüğüne yazılamayan olaylar.
@@ -791,17 +791,17 @@ Bu ilke ayarı, güvenlik alt sisteminin bütünlüğünü ihlal eden aşağıda
 	Kod Bütünlüğü tarafından belirlendiği şekliyle geçerli olmayan bir yürütülebilir dosya karma değerinin algılanması.
 	Sistem bütünlüğüne zarar veren şifreleme işlemleri.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, bir güvenlik olayı olduğu zaman neler olduğunun incelenebilmesini sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Sistem\Sistem Bütünlüğünü Denetle
 
-_*Etki:*_
+**Etki:**
 
 Eğer bu ayar yapılmazsa, güvenlik ile ilgili olaylar belirlenemeyebilir ya da elde yeterince delil olmayabilir.
 
@@ -813,7 +813,7 @@ Eğer bu ayar yapılmazsa, güvenlik ile ilgili olaylar belirlenemeyebilir ya da
 
 **'Diğer Nesne Erişim Olaylarını Denetle'yi 'Denetleme' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Diğer Nesne Erişim Olayları 
 
@@ -830,17 +830,17 @@ COM+ nesneleri için denetlenen olaylar:
 	Silinen katalog nesnesi
 
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın etkin yapılması, bir güvenlik olayı olduğu zaman neler olduğunun incelenebilmesini sağlar. Ancak, tüm olayların kaydının tutulması da büyük boyutlu harddiskler gerektirecek ve sistem performansını etkileyecektir. Ayrıca, kötü niyetli bir kullanıcı milyonlarca hata olayı oluşturup güvenlik kaydını doldurarak bilgisayarın kilitlenmesini sağlayabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Denetim yok* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Nesne Erişimi\Diğer Nesne Erişim Olaylarını Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, güvenlik ile ilgili bazı olaylar belirlenemeyebilir ya da elde yeterince delil olmayabilir. Şirket politikalarına göre bu ayarın yapılıp yapılmayacağı belirlenebilir.
 
@@ -852,7 +852,7 @@ Bu ayar yapılırsa, güvenlik ile ilgili bazı olaylar belirlenemeyebilir ya da
 
 **'Oturum Açı Denetle'yi 'Başarı ve Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı bilgisayarda kullanıcı hesabı oturum açma girişimleri tarafından oluşturulan olayları denetlemenize olanak tanır. 
 Bu alt kategorideki olaylar oturum oluşturmayla ilgilidir ve erişilmiş olan bilgisayarda gerçekleşir. Etkileşimli oturum açma için, güvenlik denetim olayı kullanıcı hesabının oturum açtığı bilgisayarda oluşturulur. Ağdaki paylaşılan klasörlere erişim gibi bir ağ oturumunda güvenlik denetimi olayı, kaynağı barındıran bilgisayarda oluşturulur. Aşağıdaki olaylar oluşturulur:
@@ -862,17 +862,17 @@ Bu alt kategorideki olaylar oturum oluşturmayla ilgilidir ve erişilmiş olan b
 	Güvenlik tanımlayıcılarına (SID) filtre uygulanması ve oturum açma izni verilmemesi 
 
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın etkin yapılması, kötü niyetli bir kullanıcının oturum açma girişimlerinin denetlenebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneklerini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Oturum Açma/Kapatma\Oturum Açı Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
 
@@ -884,7 +884,7 @@ Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisay
 
 **'Dizin Hizmeti Erişimini Denetle'yi 'Denetim yok' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Dizin Hizmeti Erişimi
 
@@ -900,17 +900,17 @@ Hacim: Etki alanı denetleyicilerinde Yüksek. İstemci bilgisayarlarında Yok.
 
 Sunucu sürümlerinde varsayılan: Başarılı.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılmaması, daha önceki denetleme adımlarında da olduğu gibi kötü niyetli girişimlerin denetlenebilmesine olanak sağlar. Ancak, diğer denetleme yapılandırmalarında da olduğu gibi, bu kayıtlar şiştiği zaman sistem performansını olumsuz yönde etkileyebilir. Kötü niyetli bir kullanıcı bu kayıtları şişirecek hamlelerde bulunabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Denetim yok* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\DS Erişimi\Dizin Hizmeti Erişimini Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, bazı güvenlik tehditlerinin kaydı oluşturulmayabilir.
 
@@ -923,7 +923,7 @@ Bu ayar yapılırsa, bazı güvenlik tehditlerinin kaydı oluşturulmayabilir.
 
 **'İşlem Oluşturmayı Denetle'yi 'Başarı' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, işlem oluşturulduğunda veya başlatıldığında oluşturulan olayları denetlemenize olanak tanır. İşlemi oluşturan uygulamanın veya kullanıcının adı da denetlenir.
 
@@ -933,17 +933,17 @@ Bu ilke ayarını yapılandırmazsanız, işlem oluşturulduğunda hiçbir denet
 Hacim: Bilgisayarın nasıl kullanıldığına bağlıdır. 
 
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, diğer denetleme yapılandırmalarında olduğu gibi bilgisayarda oluşturulan işlemlerin denetlenebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Ayrıntılı İzleme\İşlem Oluşturmayı Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
 
@@ -956,7 +956,7 @@ Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisay
 
 **'İlke Değişimini Denetle'yi 'Başarı' ve 'Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, güvenlik denetim ilkesi ayarlarında yapılan aşağıdaki gibi değişiklikleri denetlemenize olanak tanır:
 
@@ -981,17 +981,17 @@ Not: Sistem erişim denetim listesi (SACL) değişiklik denetimi, bir nesnenin S
 Bu ilke ayarını yapılandırırsanız, uzak RPC bağlantısı girişiminde bulunulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı girişimleri, Hata denetimleri de başarısız girişimleri kaydeder.
 Bu ilke ayarını yapılandırmazsanız, uzak RPC bağlantısı girişimlerinde hiçbir denetim olayı oluşturulmaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, denetleme ilkelerinin değiştirilip değiştirilmediğinin ya da değiştirilmeye çalışıldığının görülebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\İlke Değişimi\İlke Değişimini Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisayar performansında hafif bir düşüş yaşanabilir.
 
@@ -1004,7 +1004,7 @@ Bu ayar yapılırsa, ilgili kaydın çok büyük yer tutması durumunda bilgisay
 
 **'Kullanıcı Hesabı Yönetimini Denetle'yi 'Başarı' ve 'Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı kullanıcı hesaplarındaki değişiklikleri denetlemenize olanak tanır. Olaylar şunlardır:
 	Kullanıcı hesabının oluşturulması, değiştirilmesi, silinmesi; yeniden adlandırılması, devre dışı bırakılması, kilitlenmesi veya kilidinin açılması.
@@ -1021,17 +1021,17 @@ Hacim: Düşük.
 
 Varsayılan: Başarılı.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, bir kullanıcı hesabının değiştirilmeye çalışıldığının görülebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Hesap Yönetimi\İlke Değişimini Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, sadece başarılı değil başarısız girişimler de kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
 
@@ -1042,7 +1042,7 @@ Bu ayar yapılırsa, sadece başarılı değil başarısız girişimler de kayde
 
 **'Kimlik Bilgisi Doğrulamayı Denetle'yi 'Başarı' ve 'Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, kullanıcı hesabı oturum açma kimlik bilgileri üzerinde yapılan doğrulama sınamalarıyla oluşturulan olayları denetlemenize olanak tanır.
 
@@ -1054,17 +1054,17 @@ Hacim: Etki alanı denetleyicilerinde Yüksek.
 
 Sunucu sürümlerinde varsayılan: Başarılı.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, oturum açma kimlik bilgileri üzerinde yapılan doğrulama sınamalarının görülebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Hesap Oturumu Açma\Kimlik Bilgisi Doğrulamayı Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, sadece başarılı değil başarısız sınamalar da kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
 
@@ -1076,7 +1076,7 @@ Bu ayar yapılırsa, sadece başarılı değil başarısız sınamalar da kayded
 
 **'Hassas Ayrıcalık Kullanımını Denetle'yi 'Başarı' ve 'Hata' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, aşağıdaki gibi hassas ayrıcalıklar (kullanıcı hakları) kullanıldığında oluşturulan olayları denetlemenize olanak tanır:
 
@@ -1116,17 +1116,17 @@ Bu ilke ayarını yapılandırmazsanız, hassas ayrıcalık isteklerinde bulunul
 
 Hacim: Yüksek.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu ayarın yapılması, hassas ayrıcalık isteklerinde bulunanların ve bulunmaya çalışanların görülebilmesine olanak sağlar.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Başarı* ve *Hata* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Denetim İlkesi Yapılandırması\Sistem denetim ilkeleri\Ayrıcalık Kullanımı\Hassas Ayrıcalık Kullanımını Denetle
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, başarılı ve başarısız girişimler kaydedilecektir. Bilgisayar performansı olumsuz etkilenebilir.
 
@@ -1142,21 +1142,21 @@ Bu ayar yapılırsa, başarılı ve başarısız girişimler kaydedilecektir. Bi
 
 **'Windows Güvenlik Duvarı Özellikleri: Özel Profil: Tek noktaya yayın yanıtına izin ver'i 'Hayır' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Çok noktaya yayın veya yayın ağ trafiği için tek noktaya yayın yanıtına izin verir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bir saldırgan unicast veya multicast mesajlarına zararlı içerik ile cevap verebilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Hayır* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Özel Profil\Ayarlar\Tek noktaya yayın yanıtına izin ver
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılırsa, Windows Güvenlik Duvarı tüm unicast yanıtları engelleyecektir.
 
@@ -1169,21 +1169,21 @@ Bu ayar yapılırsa, Windows Güvenlik Duvarı tüm unicast yanıtları engelley
 
 **'Windows Güvenlik Duvarı Özellikleri: Ortak Profil: Gelen bağlantılar'ı 'Engelle' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Windows Firewall'un herhangi bir kural ile eşleşmeyen bir gelen bağlantıyı ne yapacağını ayarlar.Varsayılan olarak bu bağlantılar (eğer bu bağlantıya özel bir kural yok ise) bloke edilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu yapılandırma yapılmazsa, bir saldırgan ağ servislerindeki zayıflıkları kullanarak daha kolay bir şekilde uzaktan bu bilgisayara erişebilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Engelle (Varsayılan)* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Ortak Profil\Durum\Gelen bağlantılar
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı tanınmayan gelen bağlantıları engelleyecektir.
 
@@ -1194,21 +1194,21 @@ Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı tanınmayan gelen 
 
 **'Windows Güvenlik Duvarı Özellikleri: Etki Alanı Profil: Güvenlik duvarı durumu'nu 'Açık (önerilen)' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Windows Firewall'un bu etki alanı profili için çalışıp çalışmayacağı belirtilir.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu yapılandırma yapılmazsa, bir saldırgan ağ servislerindeki zayıflıkları kullanarak daha kolay bir şekilde bu bilgisayara erişebilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarda *Açık (önerilen)* seçeneğini seçiniz.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Gelişmiş Güvenlik ile birlikte Windows Güvenlik Duvarı\Gelişmiş Güvenlik Özellikli Windows Güvenlik Duvarı\Windows Güvenlik Duvarı Özellikleri\Etki Alanı Profil\Durum\Güvenlik duvarı durumu
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı bu etki alanı profili için çalışır durumda olacaktır.
 
@@ -1218,7 +1218,7 @@ Bu ayar zaten varsayılan ayardır. Windows Güvenlik Duvarı bu etki alanı pro
 
 **'Hesap Kilitleme Süresi'ni '15 (ya da daha büyük)' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu güvenlik ayarı, kilitlenmiş bir hesabın otomatik olarak kilidi açılmazdan önce kilitli kalacağı süreyi dakika cinsinden saptar. Kullanılabilir aralık 0 - 99.999 dakika arasıdır. Hesap kilitleme süresini 0 olarak ayarlarsanız, yönetici açıkça kilidini açana kadar hesap kilitli kalır.
 
@@ -1226,17 +1226,17 @@ Bir hesap kilitleme eşiği tanımlanırsa, hesap kilitleme süresi sıfırlama 
 
 Varsayılan: Yoktur, çünkü bu ilke ayarının yalnızca bir Hesap kilitleme eşik değeri belirtilmişse anlamı vardır.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bu yapılandırma yapılmazsa, bir saldırgan sürekli oturum açmaya çalışarak bir DoS saldırısı yapabilir. Ya da sözlük saldırısı gibi tekniklerle parola elde etmeye çalışabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarı *15* ya da daha fazla bir değere ayarlayınız.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Hesap Kilitleme İlkesi\Hesap Kilitleme Süresi
 
-_*Etki:*_
+**Etki:**
 
 Bu ayarı *0* yaparak sadece yöneticinin gelerek o bilgisayarın kilidini açması sağlanabilir. Ancak başta çok mantıklı gibi görünen bu önlem, uzun dönemde yardım masasının çok yorulmasına neden olabilir.
 
@@ -1246,7 +1246,7 @@ Bu ayarı *0* yaparak sadece yöneticinin gelerek o bilgisayarın kilidini açma
 
 **'En Kısa Parola Uzunluğu'nu '14' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu güvenlik ayarı, bir kullanıcı hesabı parolasının içerebileceği en az karakter sayısını saptar. 1 - 14 karakter arası bir değer ayarlayabilirsiniz; karakter sayısını 0 olarak ayarlayarak da parolanın hiç gerekmemesini sağlayabilirsiniz.
 
@@ -1257,17 +1257,17 @@ Varsayılan:
 
 Not: Varsayılan olarak, üye bilgisayarlar kendi etki alanı denetleyicilerinin yapılandırmasına uyar.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Uzun parola kullanımı kaba kuvvet saldırılarını veya sözlük saldırılarını kesin bir biçimde engellemese de bu saldırıların başarı ihtimallerini düşürecektir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. İlgili ayarı *14*e ayarlayınız.
 
 Bilgisayar Yapılandırması\Windows Ayarları\Güvenlik Ayarları\Parola İlkesi\En kısa parola uzunluğu
 
-_*Etki:*_
+**Etki:**
 
 Çok uzun parola gereksinimleri, insanların bu parolaları hatırlaması zor olacağı için bu parolaları bir yere yazma veya unutma ihtimallerini artırmaktadır. Bu nedenle minimum uzunluk ne çok kısa ne de çok uzun olmalıdır.
 
@@ -1279,7 +1279,7 @@ _*Etki:*_
 
 **'Ekleri açarken virüsten koruma programlarını bilgilendir'i 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı, kayıtlı virüsten koruma programlarını bilgilendirme davranışını yönetmenize izin verir. Birden çok program kayıtlı ise, tümü bilgilendirilir. Kayıtlı virüsten koruma programı, dosyalar bilgisayarın e-posta sunucusuna geldiğinde erişim sırasında denetim ve dosya taraması gerçekleştiriyorsa, ilerideki çağrılar gereksiz olur. 
 
@@ -1289,17 +1289,17 @@ Bu ilkeyi devre dışı bırakırsanız, Windows dosya ekleri açıldığında, 
 
 Bu ilkeyi yapılandırmazsanız, Windows dosya ekleri açıldığında, kayıtlı virüsten koruma programını çağırmaz.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Erişim sırasında antivirüs programları eklentiyi taramazsa daha sonra bu dosyayı tarayacak fırsatı bulamadan dosya içerisindeki kötü niyetli yazılım vs. aktive olabilir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Kullanıcı Yapılandırması\Windows Bileşenleri\Ek Yöneticisi\Ekleri açarken virüsten koruma programlarını bilgilendir
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılandırıldığında, tüm indirilen dosyalar ve tüm e-mail eklentileri antivirüs tarafından taranacaktır.
 
@@ -1308,7 +1308,7 @@ Bu ayar yapılandırıldığında, tüm indirilen dosyalar ve tüm e-mail eklent
 #####2.1.2.1 Kişiselleştirme
 **'Ekran koruyucuyu parolayla koru'yu 'Etkin' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bilgisayarda kullanılan ekran koruyucuların parola korumalı olup olmayacağını belirler.
 
@@ -1322,17 +1322,17 @@ Bir bilgisayarın parola korumalı olmasını sağlamak için, "Ekran Koruyucuyu
 
 Not: Ekran Koruyucu sekmesini kaldırmak için "Ekran Koruyucuyu değiştirmeyi engelle" ayarını kullanın.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bilgisayarın kullanıcısının bilgisayar başından kalkması durumunda, bu ayar yapılandırılmazsa oradan geçen herhangi biri bilgisayara erişebilecektir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
 
 Kullanıcı Yapılandırması\Yönetim Şablonları\Denetim Masası\Kişiselleştirme\Ekran koruyucuyu parolayla koru
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılandırıldığında, kullanıcılar ekran koruyucudan çıkmak için parola girmek durumunda kalacaktır.
 
@@ -1340,7 +1340,7 @@ Bu ayar yapılandırıldığında, kullanıcılar ekran koruyucudan çıkmak iç
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
 
 
-_*Tanım:*_
+**Tanım:**
 
 Ekran koruyucu başlatılmadan önce geçmesi gereken kullanıcı boş kalma süresini belirtir.
 
@@ -1358,17 +1358,16 @@ Aşağıdaki durumlarda bu ayarın etkisi yoktur:
 
 Yapılandırılmadığında, istemcideki Kişiselleştirme veya Görüntü Denetim Masası'nda bulunan Ekran Koruyucu iletişim kutusunda ayarlanan süre kullanılır. Varsayılan değer 15 dakikadır.
 
-_*Gerekçe:*_
+**Gerekçe:**
 
 Bilgisayarın kullanıcısının bilgisayar başından kalkması durumunda, bu ayar (ve ekran koruyucunun parola ile korunması) yapılandırılmazsa oradan geçen herhangi biri bilgisayara erişebilecektir.
 
-_*İyileştirme:*_
+**İyileştirme:**
 
 Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz. İlgili ayarı *900* Saniye yapınız.
 
 Kullanıcı Yapılandırması\Yönetim Şablonları\Denetim Masası\Kişiselleştirme\Ekran koruyucu zaman aşımı
 
-_*Etki:*_
+**Etki:**
 
 Bu ayar yapılandırıldığında, bilgisayar 15 dakika boş kaldığında otomatik olarak devreye girecektir. Ancak 15 dakika zaten varsayılan süre olduğundan, kullanıcıya etkisi minimal olacaktır.
-
