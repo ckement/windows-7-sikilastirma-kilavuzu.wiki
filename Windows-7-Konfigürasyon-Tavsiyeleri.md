@@ -1079,21 +1079,36 @@ Bu ayar yapılırsa, sadece başarılı değil başarısız sınamalar da kayded
 _*Tanım:*_
 
 Bu ilke ayarı, aşağıdaki gibi hassas ayrıcalıklar (kullanıcı hakları) kullanıldığında oluşturulan olayları denetlemenize olanak tanır:
-	**Ayrıcalıklı bir hizmetin çağrılması.
-	**Aşağıdaki ayrıcalıklardan birinin çağrılması:
-		***İşletim sisteminin parçası gibi davranma.
-		***Dosyaları ve dizinleri yedekleme.
-		***Belirteç nesnesi oluşturma.
-		***Programların hatalarını ayıklama.
-		***Bilgisayar ve kullanıcı hesaplarına temsilci seçilmek üzere güvenilmesini sağlama.
-		***Güvenlik denetimleri oluşturma.
-		***Kimlik doğrulamasından sonra istemcinin özelliklerini alma.
-		***Aygıt sürücülerini yükleme ve kaldırma.
-		***Denetim ve güvenlik günlüğünü yönetme.
-		***Üretici yazılımı ortam değerlerini değiştirme.
-		***İşlem düzeyi belirtecini değiştirme.
-		***Dosyaları ve dizinleri geri yükleme.
-		***Dosyaların ve diğer nesnelerin sahipliğini alma.
+
+* Ayrıcalıklı bir hizmetin çağrılması.
+	
+* Aşağıdaki ayrıcalıklardan birinin çağrılması:
+		
+  - İşletim sisteminin parçası gibi davranma.
+
+  - Dosyaları ve dizinleri yedekleme.
+
+  - Belirteç nesnesi oluşturma.
+
+  - Programların hatalarını ayıklama.
+
+  - Bilgisayar ve kullanıcı hesaplarına temsilci seçilmek üzere güvenilmesini sağlama.
+
+  - Güvenlik denetimleri oluşturma.
+
+  - Kimlik doğrulamasından sonra istemcinin özelliklerini alma.
+
+  - Aygıt sürücülerini yükleme ve kaldırma.
+
+  - Denetim ve güvenlik günlüğünü yönetme.
+
+  - Üretici yazılımı ortam değerlerini değiştirme.
+
+  - İşlem düzeyi belirtecini değiştirme.
+
+  - Dosyaları ve dizinleri geri yükleme.
+
+  - Dosyaların ve diğer nesnelerin sahipliğini alma.
 
 Bu ilke ayarını yapılandırırsanız, hassas ayrıcalık isteklerinde bulunulduğunda bir denetim olayı oluşturulur. Başarı denetimleri başarılı istekleri, Hata denetimleri de başarısız istekleri kaydeder.
 
