@@ -1291,32 +1291,69 @@ Bu ayar yapılandırıldığında, tüm indirilen dosyalar ve tüm e-mail eklent
 
 ####2.1.2 Denetim Masası
 #####2.1.2.1 Kişiselleştirme
-**'Ekran koruyucuyu etkinleştir'i 'Etkin' yap**
+**'Ekran koruyucuyu parolayla koru'yu 'Etkin' yap**
 
 _*Tanım:*_
 
-sdf
+Bilgisayarda kullanılan ekran koruyucuların parola korumalı olup olmayacağını belirler.
+
+Bu ayarı etkinleştirirseniz, tüm ekran koruyucular parola korumalı olur. Bu ayarı devre dışı bırakırsanız, hiçbir ekran koruyucuda parola koruması ayarlanamaz.
+
+Bu ayar ayrıca, Kişiselleştirme ve Görüntü Denetim Masası'ndaki Ekran Koruyucu iletişim kutusunda bulunan "Parola korumalı" onay kutusunu devre dışı bırakır; böylece kullanıcılar parola koruması ayarını değiştiremez.
+
+Bu ayarı yapılandırmazsanız, kullanıcılar her bir ekran koruyucu için parola koruması ayarlayıp ayarlamayacaklarını seçebilir.
+
+Bir bilgisayarın parola korumalı olmasını sağlamak için, "Ekran Koruyucuyu etkinleştir" ayarını etkinleştirin ve "Ekran Koruyucu zaman aşımı" ayarını kullanarak bir zaman aşımı belirtir.
+
+Not: Ekran Koruyucu sekmesini kaldırmak için "Ekran Koruyucuyu değiştirmeyi engelle" ayarını kullanın.
 
 _*Gerekçe:*_
 
-asd
+Bilgisayarın kullanıcısının bilgisayar başından kalkması durumunda, bu ayar yapılandırılmazsa oradan geçen herhangi biri bilgisayara erişebilecektir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz.
+
+Kullanıcı Yapılandırması\Yönetim Şablonları\Denetim Masası\Kişiselleştirme\Ekran koruyucuyu parolayla koru
+
+_*Etki:*_
+
+Bu ayar yapılandırıldığında, kullanıcılar ekran koruyucudan çıkmak için parola girmek durumunda kalacaktır.
+
 
 **'Ekran koruyucu zaman aşımı'nı 'Etkin:900' ya da daha aşağı yap**
 
+
 _*Tanım:*_
 
-sdf
+Ekran koruyucu başlatılmadan önce geçmesi gereken kullanıcı boş kalma süresini belirtir.
+
+Yapılandırıldığında, bu boşta kalma süresi en az 1 saniye ve en çok 86.400 saniye (veya 24 saat) arasında bir değer olarak ayarlanabilir. Sıfır olarak ayarlanırsa, ekran koruyucu başlatılmaz.
+
+Aşağıdaki durumlarda bu ayarın etkisi yoktur:
+
+    - Ayar devre dışı veya yapılandırılmamış.
+
+    - Bekleme süresi sıfır olarak ayarlanmış.
+
+    - "Ekran koruyucuyu etkinleştir" ayarı devre dışı bırakılmış.
+
+    - Ne "Ekran koruyucu çalıştırılabilir adı" ayarı, ne de istemci bilgisayarın Kişiselleştirme ve Görüntü Denetim Masası istemcide geçerli, var olan bir ekran koruyucu programı belirtmiyor.
+
+Yapılandırılmadığında, istemcideki Kişiselleştirme veya Görüntü Denetim Masası'nda bulunan Ekran Koruyucu iletişim kutusunda ayarlanan süre kullanılır. Varsayılan değer 15 dakikadır.
 
 _*Gerekçe:*_
 
-asd
+Bilgisayarın kullanıcısının bilgisayar başından kalkması durumunda, bu ayar (ve ekran koruyucunun parola ile korunması) yapılandırılmazsa oradan geçen herhangi biri bilgisayara erişebilecektir.
 
 _*İyileştirme:*_
 
-asd
+Tavsiye edilen yapılandırmayı gerçekleştirmek için, aşağıda verilen konfigürasyon dizinine gidiniz. *Etkin* seçeneğini seçiniz. İlgili ayarı *900* Saniye yapınız.
 
+Kullanıcı Yapılandırması\Yönetim Şablonları\Denetim Masası\Kişiselleştirme\Ekran koruyucu zaman aşımı
+
+_*Etki:*_
+
+Bu ayar yapılandırıldığında, bilgisayar 15 dakika boş kaldığında otomatik olarak devreye girecektir. Ancak 15 dakika zaten varsayılan süre olduğundan, kullanıcıya etkisi minimal olacaktır.
 
