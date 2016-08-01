@@ -8,7 +8,7 @@ Bu sayfa, CIS Microsoft Windows 7 Benchmark v2.1.0 dokümanındaki konfigürasyo
 ######1.1.1.1.1 İşletim Sistemi Sürücüleri
 **'En kısa PIN uzunluğunu başlangıç için yapılandır'ı 'Etkin:7' yap**
 
-_*Tanım:*_
+**Tanım:**
 
 Bu ilke ayarı bir Güvenilir Platform Modülü (TPM) başlatma PIN'i için en kısa uzunluk yapılandırmanıza izin verir. Bu ilke ayarı BitLocker'ı açtığınızda uygulanır. Başlatma PIN'inin en az 4, en çok 20 rakamlık bir uzunluğu olmalıdır.
 Bu ilke ayarını etkinleştirirseniz, başlatma PIN'i ayarlanırken en az belirli bir sayıda rakam kullanılmasını isteyebilirsiniz.
